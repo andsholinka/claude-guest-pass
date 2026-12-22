@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-title-id="Claude Pro 7 Hari Gratis — Guest Pass by TaraTech" data-title-en="Claude Pro 7 Days Free — Guest Pass by TaraTech">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -27,6 +27,9 @@
     seperti halaman member (mask_name) + tier-nya, BUKAN jam link lagi (sejak 22 Des 16:47 WIB)
   Refresh bareng "update member web": hitung ulang angka di atas, ganti
   di panel PANTAUAN LANGSUNG + ticker + statistik bukti, lalu push.
+  Bahasa: tiap teks punya data-i18n-id + data-i18n-en — kalau ganti angka,
+  ganti KEDUA versinya (tanggal EN: "Dec 22, 2026"; ticker span baru wajib
+  pakai <span class="tl" data-tier-days="1|7|30" data-tier-case="upper">).
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,6 +59,9 @@
   .live-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 1.8s infinite; }
   @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
   .nav-cta { background: var(--orange); color: #1c0d06; font-weight: 800; padding: 9px 18px; border-radius: 6px; text-decoration: none; font-size: 14px; white-space: nowrap; }
+  .lang-switch { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex: none; }
+  .lang-switch button { background: transparent; color: var(--muted); border: 0; font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 700; padding: 7px 10px; cursor: pointer; }
+  .lang-switch button.on { background: var(--orange); color: #1c0d06; }
 
   /* ---- hero ---- */
   .hero { display: grid; grid-template-columns: 1.55fr 1fr; gap: 44px; padding: 68px 0 52px; align-items: start; }
@@ -172,147 +178,188 @@
 <header class="nav"><div class="wrap">
   <a class="brand" href="/"><img class="brand-icon" src="/icon-robot-anim.png" alt="" width="32" height="32"><span class="brand-text">Tara<em>Tech</em><small>STUDIO</small></span></a>
   <div class="nav-right">
-    <span class="live-pill"><span class="dot"></span>LIVE · BERBURU 24 JAM</span>
-    <a class="nav-cta" href="https://t.me/taratechstudio_bot">Order Sekarang</a>
+    <div class="lang-switch" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" onclick="ttSetLang('id')">ID</button><button type="button" data-lang="en" onclick="ttSetLang('en')">EN</button></div>
+    <span class="live-pill"><span class="dot"></span><span data-i18n-id="LIVE · BERBURU 24 JAM" data-i18n-en="LIVE · HUNTING 24/7">LIVE · BERBURU 24 JAM</span></span>
+    <a class="nav-cta" href="https://t.me/taratechstudio_bot" data-i18n-id="Order Sekarang" data-i18n-en="Order Now">Order Sekarang</a>
   </div>
 </div></header>
 
 <div class="wrap">
   <div class="hero">
     <div>
-      <div class="eyebrow">Guest Pass — Claude Pro 7 Hari</div>
-      <h1>Claude Pro 7 hari <em>gratis.</em> Linknya kami yang cariin.</h1>
-      <p class="lead">Kami berburu link guest pass dari Threads, X, dan web <b>tiap 1 menit</b> — begitu ketemu, langsung masuk channel privat. Kamu tinggal klaim. <b>Siapa cepat, dia dapat.</b></p>
+      <div class="eyebrow" data-i18n-id="Guest Pass — Claude Pro 7 Hari" data-i18n-en="Guest Pass — Claude Pro 7 Days">Guest Pass — Claude Pro 7 Hari</div>
+      <h1 data-i18n-id="Claude Pro 7 hari <em>gratis.</em> Linknya kami yang cariin." data-i18n-en="Claude Pro 7 days <em>free.</em> We hunt the links for you.">Claude Pro 7 hari <em>gratis.</em> Linknya kami yang cariin.</h1>
+      <p class="lead" data-i18n-id="Kami berburu link guest pass dari Threads, X, dan web <b>tiap 1 menit</b> — begitu ketemu, langsung masuk channel privat. Kamu tinggal klaim. <b>Siapa cepat, dia dapat.</b>" data-i18n-en="We hunt guest pass links from Threads, X, and the web <b>every 1 minute</b> — the moment one is found, it goes straight into the private channel. You just claim it. <b>First come, first served.</b>">Kami berburu link guest pass dari Threads, X, dan web <b>tiap 1 menit</b> — begitu ketemu, langsung masuk channel privat. Kamu tinggal klaim. <b>Siapa cepat, dia dapat.</b></p>
       <div class="cta-row">
-        <a class="btn" href="https://t.me/taratechstudio_bot">Order Akses — Bot Toko</a>
-        <a class="btn ghost" href="/member/">Lihat member aktif</a>
+        <a class="btn" href="https://t.me/taratechstudio_bot" data-i18n-id="Order Akses — Bot Toko" data-i18n-en="Order Access — Shop Bot">Order Akses — Bot Toko</a>
+        <a class="btn ghost" href="/member/" data-i18n-id="Lihat member aktif" data-i18n-en="See active members">Lihat member aktif</a>
       </div>
-      <p class="hero-note">Harga cek langsung di bot — klik order, harga &amp; QRIS muncul di sana.</p>
+      <p class="hero-note" data-i18n-id="Harga cek langsung di bot — klik order, harga &amp; QRIS muncul di sana." data-i18n-en="Check prices in the bot — tap order and the price &amp; QRIS show up there.">Harga cek langsung di bot — klik order, harga &amp; QRIS muncul di sana.</p>
     </div>
     <aside class="live-panel" aria-label="Pantauan langsung">
-      <h2><span class="dot"></span>PANTAUAN LANGSUNG</h2>
-      <div class="live-row"><span class="k">KODE KETEMU HARI INI</span><span class="v">156</span></div>
-      <div class="live-row"><span class="k">TERAKHIR MASUK CHANNEL</span><span class="v">22:35 <small>WIB</small></span></div>
-      <div class="live-row"><span class="k">MEMBER AKTIF</span><span class="v">45</span></div>
-      <div class="live-row"><span class="k">INTERVAL CARI</span><span class="v">1 <small>menit</small></span></div>
-      <div class="live-stamp">Diperbarui 22 Des 2026, 22:40 WIB — angka berubah tiap ada link baru.</div>
+      <h2><span class="dot"></span><span data-i18n-id="PANTAUAN LANGSUNG" data-i18n-en="LIVE MONITOR">PANTAUAN LANGSUNG</span></h2>
+      <div class="live-row"><span class="k" data-i18n-id="KODE KETEMU HARI INI" data-i18n-en="CODES FOUND TODAY">KODE KETEMU HARI INI</span><span class="v">156</span></div>
+      <div class="live-row"><span class="k" data-i18n-id="TERAKHIR MASUK CHANNEL" data-i18n-en="LAST INTO CHANNEL">TERAKHIR MASUK CHANNEL</span><span class="v">22:35 <small>WIB</small></span></div>
+      <div class="live-row"><span class="k" data-i18n-id="MEMBER AKTIF" data-i18n-en="ACTIVE MEMBERS">MEMBER AKTIF</span><span class="v">45</span></div>
+      <div class="live-row"><span class="k" data-i18n-id="INTERVAL CARI" data-i18n-en="HUNT INTERVAL">INTERVAL CARI</span><span class="v">1 <small data-i18n-id="menit" data-i18n-en="min">menit</small></span></div>
+      <div class="live-stamp" data-i18n-id="Diperbarui 22 Des 2026, 22:40 WIB — angka berubah tiap ada link baru." data-i18n-en="Updated Dec 22, 2026, 22:40 WIB — numbers change whenever a new link drops.">Diperbarui 22 Des 2026, 22:40 WIB — angka berubah tiap ada link baru.</div>
     </aside>
   </div>
 </div>
 
 <div class="ticker" aria-hidden="true"><div class="ticker-track">
-  <span><b>● @Za••n</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @Al••••••••••••t</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @wh•••••••i</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @yo••••••9</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @di••••••y</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @re••••a</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @fk••y</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @sa•••••••••••1</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @Za••n</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @Al••••••••••••t</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @wh•••••••i</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @yo••••••9</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @di••••••y</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @re••••a</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @fk••y</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @sa•••••••••••1</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @Za••n</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @Al••••••••••••t</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @wh•••••••i</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @yo••••••9</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @di••••••y</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @re••••a</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @fk••y</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @sa•••••••••••1</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @Za••n</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @Al••••••••••••t</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @wh•••••••i</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @yo••••••9</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @di••••••y</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @re••••a</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @fk••y</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
+  <span><b>● @sa•••••••••••1</b> — <span class="tl" data-tier-days="1" data-tier-case="upper">24 JAM</span></span><span><i>///</i></span>
 </div></div>
 
 <div class="wrap">
   <section>
-    <div class="kicker">01 — Cara kerja</div>
-    <h2>Tiga langkah, tanpa ribet.</h2>
+    <div class="kicker" data-i18n-id="01 — Cara kerja" data-i18n-en="01 — How it works">01 — Cara kerja</div>
+    <h2 data-i18n-id="Tiga langkah, tanpa ribet." data-i18n-en="Three steps, no hassle.">Tiga langkah, tanpa ribet.</h2>
     <div class="steps">
-      <div class="step"><div class="num">01</div><div><h3>Order akses di bot</h3><p>Pilih paket 24 Jam, 1 Minggu, 1 Bulan, atau Lifetime, bayar pakai QRIS. Begitu bayar terkonfirmasi, kamu dapat link gabung channel privat.</p></div></div>
-      <div class="step"><div class="num">02</div><div><h3>Masuk channel, tunggu linknya datang</h3><p>Selama masa aktif, <b>setiap link guest pass baru langsung masuk channel</b> begitu ketemu — detik itu juga, tanpa nunggu admin online.</p></div></div>
-      <div class="step"><div class="num">03</div><div><h3>Klaim secepatnya</h3><p>Buka linknya, klaim di akun Claude kamu yang belum pernah trial. Link publik cepat mati — <b>yang cepat yang dapat.</b></p></div></div>
+      <div class="step"><div class="num">01</div><div><h3 data-i18n-id="Order akses di bot" data-i18n-en="Order access in the bot">Order akses di bot</h3><p data-i18n-id="Pilih paket 24 Jam, 1 Minggu, 1 Bulan, atau Lifetime, bayar pakai QRIS. Begitu bayar terkonfirmasi, kamu dapat link gabung channel privat." data-i18n-en="Pick the 24 Hours, 1 Week, 1 Month, or Lifetime plan and pay with QRIS. Once payment is confirmed, you get the link to join the private channel.">Pilih paket 24 Jam, 1 Minggu, 1 Bulan, atau Lifetime, bayar pakai QRIS. Begitu bayar terkonfirmasi, kamu dapat link gabung channel privat.</p></div></div>
+      <div class="step"><div class="num">02</div><div><h3 data-i18n-id="Masuk channel, tunggu linknya datang" data-i18n-en="Join the channel, wait for the links">Masuk channel, tunggu linknya datang</h3><p data-i18n-id="Selama masa aktif, <b>setiap link guest pass baru langsung masuk channel</b> begitu ketemu — detik itu juga, tanpa nunggu admin online." data-i18n-en="While your access is active, <b>every new guest pass link goes straight into the channel</b> the second it is found — no waiting for an admin to be online.">Selama masa aktif, <b>setiap link guest pass baru langsung masuk channel</b> begitu ketemu — detik itu juga, tanpa nunggu admin online.</p></div></div>
+      <div class="step"><div class="num">03</div><div><h3 data-i18n-id="Klaim secepatnya" data-i18n-en="Claim it fast">Klaim secepatnya</h3><p data-i18n-id="Buka linknya, klaim di akun Claude kamu yang belum pernah trial. Link publik cepat mati — <b>yang cepat yang dapat.</b>" data-i18n-en="Open the link and claim it on a Claude account that has never had a trial. Public links die fast — <b>first come, first served.</b>">Buka linknya, klaim di akun Claude kamu yang belum pernah trial. Link publik cepat mati — <b>yang cepat yang dapat.</b></p></div></div>
     </div>
   </section>
 
   <section id="paket">
-    <div class="kicker">02 — Paket</div>
-    <h2>Pilih paket aksesmu.</h2>
-    <p class="sub">Harga cek langsung di bot — klik paketnya, harga dan QRIS muncul di sana.</p>
+    <div class="kicker" data-i18n-id="02 — Paket" data-i18n-en="02 — Plans">02 — Paket</div>
+    <h2 data-i18n-id="Pilih paket aksesmu." data-i18n-en="Pick your access plan.">Pilih paket aksesmu.</h2>
+    <p class="sub" data-i18n-id="Harga cek langsung di bot — klik paketnya, harga dan QRIS muncul di sana." data-i18n-en="Check prices in the bot — tap a plan and the price and QRIS show up there.">Harga cek langsung di bot — klik paketnya, harga dan QRIS muncul di sana.</p>
     <div class="tiers">
       <div class="tier">
-        <div><h3>24 Jam</h3><div class="dur">BUAT COBA-COBA DULU</div></div>
-        <div class="dur">MASA AKTIF<br>24 jam</div>
-        <div class="get">Semua link baru selama 24 jam, <b>langsung masuk channel privat.</b></div>
-        <a class="order" href="https://t.me/claude7dayslink_bot">Order 24 Jam →</a>
+        <div><h3 data-i18n-id="24 Jam" data-i18n-en="24 Hours">24 Jam</h3><div class="dur" data-i18n-id="BUAT COBA-COBA DULU" data-i18n-en="TO TRY IT OUT FIRST">BUAT COBA-COBA DULU</div></div>
+        <div class="dur" data-i18n-id="MASA AKTIF<br>24 jam" data-i18n-en="ACCESS<br>24 hours">MASA AKTIF<br>24 jam</div>
+        <div class="get" data-i18n-id="Semua link baru selama 24 jam, <b>langsung masuk channel privat.</b>" data-i18n-en="Every new link for 24 hours, <b>straight into the private channel.</b>">Semua link baru selama 24 jam, <b>langsung masuk channel privat.</b></div>
+        <a class="order" href="https://t.me/claude7dayslink_bot" data-i18n-id="Order 24 Jam →" data-i18n-en="Order 24 Hours →">Order 24 Jam →</a>
       </div>
       <div class="tier">
-        <div><h3>1 Minggu</h3><div class="dur">BUAT YANG SERIUS BERBURU</div></div>
-        <div class="dur">MASA AKTIF<br>7 hari</div>
-        <div class="get">Semua link baru selama 7 hari, <b>langsung masuk channel privat.</b></div>
-        <a class="order" href="https://t.me/taratechstudio_bot">Order 1 Minggu →</a>
+        <div><h3 data-i18n-id="1 Minggu" data-i18n-en="1 Week">1 Minggu</h3><div class="dur" data-i18n-id="BUAT YANG SERIUS BERBURU" data-i18n-en="FOR SERIOUS HUNTERS">BUAT YANG SERIUS BERBURU</div></div>
+        <div class="dur" data-i18n-id="MASA AKTIF<br>7 hari" data-i18n-en="ACCESS<br>7 days">MASA AKTIF<br>7 hari</div>
+        <div class="get" data-i18n-id="Semua link baru selama 7 hari, <b>langsung masuk channel privat.</b>" data-i18n-en="Every new link for 7 days, <b>straight into the private channel.</b>">Semua link baru selama 7 hari, <b>langsung masuk channel privat.</b></div>
+        <a class="order" href="https://t.me/taratechstudio_bot" data-i18n-id="Order 1 Minggu →" data-i18n-en="Order 1 Week →">Order 1 Minggu →</a>
       </div>
       <div class="tier">
-        <div><h3>1 Bulan</h3><div class="dur">BUAT YANG NGGAK MAU KETINGGALAN</div></div>
-        <div class="dur">MASA AKTIF<br>30 hari</div>
-        <div class="get">Semua link baru selama 30 hari, <b>langsung masuk channel privat.</b></div>
-        <a class="order" href="https://t.me/taratechstudio_bot">Order 1 Bulan →</a>
+        <div><h3 data-i18n-id="1 Bulan" data-i18n-en="1 Month">1 Bulan</h3><div class="dur" data-i18n-id="BUAT YANG NGGAK MAU KETINGGALAN" data-i18n-en="FOR THOSE WHO DON'T WANT TO MISS OUT">BUAT YANG NGGAK MAU KETINGGALAN</div></div>
+        <div class="dur" data-i18n-id="MASA AKTIF<br>30 hari" data-i18n-en="ACCESS<br>30 days">MASA AKTIF<br>30 hari</div>
+        <div class="get" data-i18n-id="Semua link baru selama 30 hari, <b>langsung masuk channel privat.</b>" data-i18n-en="Every new link for 30 days, <b>straight into the private channel.</b>">Semua link baru selama 30 hari, <b>langsung masuk channel privat.</b></div>
+        <a class="order" href="https://t.me/taratechstudio_bot" data-i18n-id="Order 1 Bulan →" data-i18n-en="Order 1 Month →">Order 1 Bulan →</a>
       </div>
       <div class="tier">
-        <div><h3>Lifetime</h3><div class="dur">SEKALI BAYAR, SELAMANYA</div></div>
-        <div class="dur">MASA AKTIF<br>Tanpa batas</div>
-        <div class="get">Semua link baru <b>tanpa batas waktu</b>, langsung masuk channel privat.</div>
+        <div><h3>Lifetime</h3><div class="dur" data-i18n-id="SEKALI BAYAR, SELAMANYA" data-i18n-en="PAY ONCE, FOREVER">SEKALI BAYAR, SELAMANYA</div></div>
+        <div class="dur" data-i18n-id="MASA AKTIF<br>Tanpa batas" data-i18n-en="ACCESS<br>No limit">MASA AKTIF<br>Tanpa batas</div>
+        <div class="get" data-i18n-id="Semua link baru <b>tanpa batas waktu</b>, langsung masuk channel privat." data-i18n-en="Every new link <b>with no time limit</b>, straight into the private channel.">Semua link baru <b>tanpa batas waktu</b>, langsung masuk channel privat.</div>
         <a class="order" href="https://t.me/taratechstudio_bot">Order Lifetime →</a>
       </div>
     </div>
-    <p class="tiers-note">Semua paket dibayar sekali via QRIS di bot. Tidak ada biaya bulanan — yang bulanan itu Pro-nya Claude kalau kamu lupa batalkan trial.</p>
+    <p class="tiers-note" data-i18n-id="Semua paket dibayar sekali via QRIS di bot. Tidak ada biaya bulanan — yang bulanan itu Pro-nya Claude kalau kamu lupa batalkan trial." data-i18n-en="Every plan is a one-time payment via QRIS in the bot. No monthly fee — the monthly one is Claude Pro itself, if you forget to cancel the trial.">Semua paket dibayar sekali via QRIS di bot. Tidak ada biaya bulanan — yang bulanan itu Pro-nya Claude kalau kamu lupa batalkan trial.</p>
   </section>
 
   <section>
-    <div class="kicker">03 — Kenapa TaraTech</div>
-    <p class="manifesto">Linknya mati dalam hitungan menit. Kamu nggak perlu begadang mantengin timeline — <em>kami yang begadang.</em></p>
+    <div class="kicker" data-i18n-id="03 — Kenapa TaraTech" data-i18n-en="03 — Why TaraTech">03 — Kenapa TaraTech</div>
+    <p class="manifesto" data-i18n-id="Linknya mati dalam hitungan menit. Kamu nggak perlu begadang mantengin timeline — <em>kami yang begadang.</em>" data-i18n-en="Links die within minutes. You don't need to stay up watching the timeline — <em>we stay up for you.</em>">Linknya mati dalam hitungan menit. Kamu nggak perlu begadang mantengin timeline — <em>kami yang begadang.</em></p>
     <div class="why">
-      <div class="row"><div class="tag">DICARI / 24 JAM</div><p>Pencarian otomatis jalan terus dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap — <b>hari ini saja sudah 156 kode ketemu.</b></p></div>
-      <div class="row"><div class="tag">DIKIRIM / DETIK KETEMU</div><p>Link baru langsung masuk channel begitu ketemu. Nggak nunggu admin online, nggak antre DM — <b>satu tempat, semua member dapat barengan.</b></p></div>
-      <div class="row"><div class="tag">TANPA / LANGGANAN PRO</div><p>Kamu bayar aksesnya aja, bukan Pro $20/bulan. Klaim trial 7 harinya gratis — <b>batalkan sebelum hari ke-7.</b></p></div>
+      <div class="row"><div class="tag" data-i18n-id="DICARI / 24 JAM" data-i18n-en="HUNTED / 24/7">DICARI / 24 JAM</div><p data-i18n-id="Pencarian otomatis jalan terus dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap — <b>hari ini saja sudah 156 kode ketemu.</b>" data-i18n-en="Automated hunting runs non-stop from Threads, X, and the web. The moment a new link is posted, it is caught — <b>156 codes found today alone.</b>">Pencarian otomatis jalan terus dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap — <b>hari ini saja sudah 156 kode ketemu.</b></p></div>
+      <div class="row"><div class="tag" data-i18n-id="DIKIRIM / DETIK KETEMU" data-i18n-en="SENT / THE SECOND IT IS FOUND">DIKIRIM / DETIK KETEMU</div><p data-i18n-id="Link baru langsung masuk channel begitu ketemu. Nggak nunggu admin online, nggak antre DM — <b>satu tempat, semua member dapat barengan.</b>" data-i18n-en="New links go straight into the channel the moment they are found. No waiting for an admin, no DM queue — <b>one place, every member gets them together.</b>">Link baru langsung masuk channel begitu ketemu. Nggak nunggu admin online, nggak antre DM — <b>satu tempat, semua member dapat barengan.</b></p></div>
+      <div class="row"><div class="tag" data-i18n-id="TANPA / LANGGANAN PRO" data-i18n-en="NO / PRO SUBSCRIPTION">TANPA / LANGGANAN PRO</div><p data-i18n-id="Kamu bayar aksesnya aja, bukan Pro $20/bulan. Klaim trial 7 harinya gratis — <b>batalkan sebelum hari ke-7.</b>" data-i18n-en="You only pay for the access, not Pro at $20/month. The 7-day trial claim is free — <b>cancel before day 7.</b>">Kamu bayar aksesnya aja, bukan Pro $20/bulan. Klaim trial 7 harinya gratis — <b>batalkan sebelum hari ke-7.</b></p></div>
     </div>
   </section>
 
   <section>
-    <div class="kicker">04 — Bukti</div>
-    <h2>Bukti, bukan janji.</h2>
-    <p class="sub">Setiap pembelian ada struknya di channel update kami, dan daftar member aktif bisa dilihat siapa aja.</p>
+    <div class="kicker" data-i18n-id="04 — Bukti" data-i18n-en="04 — Proof">04 — Bukti</div>
+    <h2 data-i18n-id="Bukti, bukan janji." data-i18n-en="Proof, not promises.">Bukti, bukan janji.</h2>
+    <p class="sub" data-i18n-id="Setiap pembelian ada struknya di channel update kami, dan daftar member aktif bisa dilihat siapa aja." data-i18n-en="Every purchase has its receipt in our update channel, and you can see who the active members are.">Setiap pembelian ada struknya di channel update kami, dan daftar member aktif bisa dilihat siapa aja.</p>
     <div class="proof-stats">
-      <div class="stat"><b>82</b><span>KODE KETEMU HARI INI — 22 DES 2026</span></div>
-      <div class="stat"><b>42</b><span>MEMBER AKTIF SAAT INI</span></div>
-      <div class="stat"><b>1 <small>mnt</small></b><span>INTERVAL PENCARIAN LINK</span></div>
+      <div class="stat"><b>82</b><span data-i18n-id="KODE KETEMU HARI INI — 22 DES 2026" data-i18n-en="CODES FOUND TODAY — DEC 22, 2026">KODE KETEMU HARI INI — 22 DES 2026</span></div>
+      <div class="stat"><b>42</b><span data-i18n-id="MEMBER AKTIF SAAT INI" data-i18n-en="ACTIVE MEMBERS RIGHT NOW">MEMBER AKTIF SAAT INI</span></div>
+      <div class="stat"><b>1 <small data-i18n-id="mnt" data-i18n-en="min">mnt</small></b><span data-i18n-id="INTERVAL PENCARIAN LINK" data-i18n-en="LINK HUNT INTERVAL">INTERVAL PENCARIAN LINK</span></div>
     </div>
-    <p class="proof-links"><a href="https://t.me/taratechupdate">Lihat bukti pembelian di @taratechupdate</a> &nbsp;•&nbsp; <a href="/member/">Lihat member aktif</a></p>
+    <p class="proof-links"><a href="https://t.me/taratechupdate" data-i18n-id="Lihat bukti pembelian di @taratechupdate" data-i18n-en="See purchase receipts in @taratechupdate">Lihat bukti pembelian di @taratechupdate</a> &nbsp;•&nbsp; <a href="/member/" data-i18n-id="Lihat member aktif" data-i18n-en="See active members">Lihat member aktif</a></p>
   </section>
 
   <section class="faq" id="faq">
     <div class="kicker">05 — FAQ</div>
-    <h2>Yang sering ditanya.</h2>
-    <p class="sub">Jujur aja, biar nggak ada yang kecewa.</p>
-    <details><summary><span class="qn">Q.01</span>Apa itu guest pass Claude Pro?</summary><p>Undangan trial Claude Pro 7 hari dari pengguna Pro. Kamu klaim di akun Claude kamu, dan selama 7 hari itu kamu pakai semua fitur Pro — gratis.</p></details>
-    <details><summary><span class="qn">Q.02</span>Apakah linknya pasti bisa diklaim?</summary><p><b>Tidak.</b> Link guest pass itu publik dan diperebutkan — biasanya mati dalam hitungan menit karena sudah diklaim orang lain. Makanya kami kirim detik link ketemu, dan makin lama masa aktifmu, makin besar peluangmu dapat yang masih hidup.</p></details>
-    <details><summary><span class="qn">Q.03</span>Butuh kartu kredit buat klaim?</summary><p>Ya. Claude minta kartu waktu klaim trial, dan akunmu harus yang belum pernah trial atau berlangganan. Penting: <b>batalkan sebelum hari ke-7</b>, kalau tidak trial berubah jadi Pro $20/bulan.</p></details>
-    <details><summary><span class="qn">Q.04</span>Link dikirim ke mana?</summary><p><b>Ke channel privat Claude Guest Pass by TaraTech.</b> Begitu order kamu aktif, kamu dapat link gabung channel — semua link baru masuk ke sana. Sejak 22 Des 2026 link tidak lagi dikirim lewat DM bot.</p></details>
-    <details><summary><span class="qn">Q.05</span>Kalau link sudah mati waktu saya buka?</summary><p>Tunggu link berikutnya — pencarian jalan tiap menit selama aksesmu aktif. Member 1 Minggu dan 1 Bulan biasanya dapat beberapa kali kesempatan.</p></details>
+    <h2 data-i18n-id="Yang sering ditanya." data-i18n-en="Frequently asked.">Yang sering ditanya.</h2>
+    <p class="sub" data-i18n-id="Jujur aja, biar nggak ada yang kecewa." data-i18n-en="Straight answers, so nobody is disappointed.">Jujur aja, biar nggak ada yang kecewa.</p>
+    <details><summary><span class="qn">Q.01</span><span data-i18n-id="Apa itu guest pass Claude Pro?" data-i18n-en="What is a Claude Pro guest pass?">Apa itu guest pass Claude Pro?</span></summary><p data-i18n-id="Undangan trial Claude Pro 7 hari dari pengguna Pro. Kamu klaim di akun Claude kamu, dan selama 7 hari itu kamu pakai semua fitur Pro — gratis." data-i18n-en="A 7-day Claude Pro trial invite from a Pro user. You claim it on your Claude account and use every Pro feature for 7 days — free.">Undangan trial Claude Pro 7 hari dari pengguna Pro. Kamu klaim di akun Claude kamu, dan selama 7 hari itu kamu pakai semua fitur Pro — gratis.</p></details>
+    <details><summary><span class="qn">Q.02</span><span data-i18n-id="Apakah linknya pasti bisa diklaim?" data-i18n-en="Is a link guaranteed claimable?">Apakah linknya pasti bisa diklaim?</span></summary><p data-i18n-id="<b>Tidak.</b> Link guest pass itu publik dan diperebutkan — biasanya mati dalam hitungan menit karena sudah diklaim orang lain. Makanya kami kirim detik link ketemu, dan makin lama masa aktifmu, makin besar peluangmu dapat yang masih hidup." data-i18n-en="<b>No.</b> Guest pass links are public and fought over — they usually die within minutes because someone else claimed them first. That is why we send them the second they are found, and the longer your access lasts, the better your chances of catching a live one."><b>Tidak.</b> Link guest pass itu publik dan diperebutkan — biasanya mati dalam hitungan menit karena sudah diklaim orang lain. Makanya kami kirim detik link ketemu, dan makin lama masa aktifmu, makin besar peluangmu dapat yang masih hidup.</p></details>
+    <details><summary><span class="qn">Q.03</span><span data-i18n-id="Butuh kartu kredit buat klaim?" data-i18n-en="Do I need a credit card to claim?">Butuh kartu kredit buat klaim?</span></summary><p data-i18n-id="Ya. Claude minta kartu waktu klaim trial, dan akunmu harus yang belum pernah trial atau berlangganan. Penting: <b>batalkan sebelum hari ke-7</b>, kalau tidak trial berubah jadi Pro $20/bulan." data-i18n-en="Yes. Claude asks for a card when you claim the trial, and your account must never have had a trial or subscription. Important: <b>cancel before day 7</b>, or the trial turns into Pro at $20/month.">Ya. Claude minta kartu waktu klaim trial, dan akunmu harus yang belum pernah trial atau berlangganan. Penting: <b>batalkan sebelum hari ke-7</b>, kalau tidak trial berubah jadi Pro $20/bulan.</p></details>
+    <details><summary><span class="qn">Q.04</span><span data-i18n-id="Link dikirim ke mana?" data-i18n-en="Where are links sent?">Link dikirim ke mana?</span></summary><p data-i18n-id="<b>Ke channel privat Claude Guest Pass by TaraTech.</b> Begitu order kamu aktif, kamu dapat link gabung channel — semua link baru masuk ke sana. Sejak 22 Des 2026 link tidak lagi dikirim lewat DM bot." data-i18n-en="<b>To the private channel Claude Guest Pass by TaraTech.</b> Once your order is active, you get the link to join the channel — every new link goes there. Since Dec 22, 2026, links are no longer sent via bot DM."><b>Ke channel privat Claude Guest Pass by TaraTech.</b> Begitu order kamu aktif, kamu dapat link gabung channel — semua link baru masuk ke sana. Sejak 22 Des 2026 link tidak lagi dikirim lewat DM bot.</p></details>
+    <details><summary><span class="qn">Q.05</span><span data-i18n-id="Kalau link sudah mati waktu saya buka?" data-i18n-en="What if the link is already dead when I open it?">Kalau link sudah mati waktu saya buka?</span></summary><p data-i18n-id="Tunggu link berikutnya — pencarian jalan tiap menit selama aksesmu aktif. Member 1 Minggu dan 1 Bulan biasanya dapat beberapa kali kesempatan." data-i18n-en="Wait for the next one — the hunt runs every minute while your access is active. 1 Week and 1 Month members usually get several chances.">Tunggu link berikutnya — pencarian jalan tiap menit selama aksesmu aktif. Member 1 Minggu dan 1 Bulan biasanya dapat beberapa kali kesempatan.</p></details>
   </section>
 
   <div class="final">
-    <h2>Link berikutnya bisa muncul <em>kapan aja.</em></h2>
-    <p>Amankan aksesmu sekarang, biar pas link baru muncul, kamulah yang pertama dapat.</p>
+    <h2 data-i18n-id="Link berikutnya bisa muncul <em>kapan aja.</em>" data-i18n-en="The next link can drop <em>any time.</em>">Link berikutnya bisa muncul <em>kapan aja.</em></h2>
+    <p data-i18n-id="Amankan aksesmu sekarang, biar pas link baru muncul, kamulah yang pertama dapat." data-i18n-en="Secure your access now, so when a new link drops, you are the first to get it.">Amankan aksesmu sekarang, biar pas link baru muncul, kamulah yang pertama dapat.</p>
     <div class="cta-row">
-      <a class="btn tele" href="https://t.me/taratechstudio_bot">Order via Bot Toko</a>
-      <a class="btn ghost" href="https://t.me/claude7dayslink_bot">Order via Bot DM</a>
+      <a class="btn tele" href="https://t.me/taratechstudio_bot" data-i18n-id="Order via Bot Toko" data-i18n-en="Order via Shop Bot">Order via Bot Toko</a>
+      <a class="btn ghost" href="https://t.me/claude7dayslink_bot" data-i18n-id="Order via Bot DM" data-i18n-en="Order via DM Bot">Order via Bot DM</a>
     </div>
   </div>
 </div>
 
 <footer><div class="wrap">
   <div>TARATECH STUDIO — CLAUDE GUEST PASS BY TARATECH</div>
-  <div><a href="https://t.me/taratechstudio_bot">BOT TOKO</a> &nbsp;•&nbsp; <a href="https://t.me/claude7dayslink_bot">BOT DM</a> &nbsp;•&nbsp; <a href="https://t.me/taratechupdate">CHANNEL UPDATE</a></div>
+  <div><a href="https://t.me/taratechstudio_bot" data-i18n-id="BOT TOKO" data-i18n-en="SHOP BOT">BOT TOKO</a> &nbsp;•&nbsp; <a href="https://t.me/claude7dayslink_bot" data-i18n-id="BOT DM" data-i18n-en="DM BOT">BOT DM</a> &nbsp;•&nbsp; <a href="https://t.me/taratechupdate" data-i18n-id="CHANNEL UPDATE" data-i18n-en="UPDATE CHANNEL">CHANNEL UPDATE</a></div>
 </div></footer>
 
 <div class="sticky">
-  <a class="btn" href="https://t.me/taratechstudio_bot">Order Akses</a>
+  <a class="btn" href="https://t.me/taratechstudio_bot" data-i18n-id="Order Akses" data-i18n-en="Order Access">Order Akses</a>
 </div>
+<script>
+(function(){
+  var KEY='tt-lang';
+  var TIERS={1:['24 Jam','24 Hours'],7:['1 Minggu','1 Week'],30:['1 Bulan','1 Month']};
+  function tierLabel(d,l,up){
+    var t;
+    if(d>=365) t='Lifetime';
+    else if(TIERS[d]) t=(l==='en'?TIERS[d][1]:TIERS[d][0]);
+    else t=(l==='en'?d+' Days':d+' Hari');
+    return up? t.toUpperCase() : t;
+  }
+  function detect(){
+    try{ var s=localStorage.getItem(KEY); if(s==='id'||s==='en') return s; }catch(e){}
+    return ((navigator.language||'id').toLowerCase().indexOf('en')===0)?'en':'id';
+  }
+  function apply(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-i18n-id]').forEach(function(el){
+      var v=el.getAttribute(l==='en'?'data-i18n-en':'data-i18n-id');
+      if(v!==null) el.innerHTML=v;
+    });
+    document.querySelectorAll('[data-tier-days]').forEach(function(el){
+      el.textContent=tierLabel(parseInt(el.getAttribute('data-tier-days'),10)||0,l,
+        el.getAttribute('data-tier-case')==='upper');
+    });
+    document.querySelectorAll('[data-exp-fmt]').forEach(function(el){
+      el.textContent=(l==='en'?'expires ':'habis ')+el.getAttribute('data-exp-fmt')+' WIB';
+    });
+    var t=document.documentElement.getAttribute(l==='en'?'data-title-en':'data-title-id');
+    if(t) document.title=t;
+    document.querySelectorAll('.lang-switch button').forEach(function(b){
+      b.classList.toggle('on',b.getAttribute('data-lang')===l);
+    });
+    try{ localStorage.setItem(KEY,l); }catch(e){}
+    window.ttLang=l;
+  }
+  window.ttSetLang=apply;
+  apply(detect());
+})();
+</script>
 </body>
 </html>

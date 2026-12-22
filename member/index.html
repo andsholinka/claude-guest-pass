@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-title-id="Member Aktif — TaraTech Studio" data-title-en="Active Members — TaraTech Studio">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -39,6 +39,10 @@
   .brand small { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 11px; color: var(--muted); letter-spacing: .14em; margin-left: 6px; }
   nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
   nav a:hover { color: var(--ink); }
+  .head-right { display: flex; align-items: center; gap: 14px; }
+  .lang-switch { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex: none; }
+  .lang-switch button { background: transparent; color: var(--muted); border: 0; font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 700; padding: 7px 10px; cursor: pointer; }
+  .lang-switch button.on { background: var(--orange); color: #1c0d06; }
   .hero { padding: 52px 0 8px; }
   .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .16em; color: var(--orange); text-transform: uppercase; }
   .hero h1 { font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(38px, 6vw, 60px); line-height: 1; letter-spacing: -.02em; text-transform: uppercase; margin-top: 14px; }
@@ -74,266 +78,338 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="/">Tara<em>Tech</em><small>STUDIO</small></a>
-  <nav><a href="/">Beranda</a><a href="https://t.me/taratechstudio_bot">Order di Bot</a></nav>
+  <div class="head-right"><nav><a href="/" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><a href="https://t.me/taratechstudio_bot" data-i18n-id="Order di Bot" data-i18n-en="Order in Bot">Order di Bot</a></nav><div class="lang-switch" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" onclick="ttSetLang('id')">ID</button><button type="button" data-lang="en" onclick="ttSetLang('en')">EN</button></div></div>
 </div></header>
 <div class="wrap">
   <div class="hero">
-    <div class="eyebrow">Daftar member — diperbarui 22 Dec 2026, 22:40 WIB</div>
-    <h1>Member <em>Aktif</em></h1>
-    <p>Member akses Claude Guest Pass by TaraTech yang masih aktif sekarang. Username dan ID Telegram disamarkan demi privasi member.</p>
-    <div class="status"><span class="dot"></span>45 MEMBER AKTIF &nbsp;•&nbsp; DIPERBARUI 22 Dec 2026, 22:40 WIB</div>
+    <div class="eyebrow" data-i18n-id="Daftar member — diperbarui 23 Dec 2026, 06:33 WIB" data-i18n-en="Member list — updated 23 Dec 2026, 06:33 WIB">Daftar member — diperbarui 23 Dec 2026, 06:33 WIB</div>
+    <h1 data-i18n-id="Member <em>Aktif</em>" data-i18n-en="Active <em>Members</em>">Member <em>Aktif</em></h1>
+    <p data-i18n-id="Member akses Claude Guest Pass by TaraTech yang masih aktif sekarang. Username dan ID Telegram disamarkan demi privasi member." data-i18n-en="Claude Guest Pass by TaraTech access members who are still active right now. Telegram usernames and IDs are masked to protect member privacy.">Member akses Claude Guest Pass by TaraTech yang masih aktif sekarang. Username dan ID Telegram disamarkan demi privasi member.</p>
+    <div class="status"><span class="dot"></span><span data-i18n-id="51 MEMBER AKTIF • DIPERBARUI 23 Dec 2026, 06:33 WIB" data-i18n-en="51 ACTIVE MEMBERS • UPDATED 23 Dec 2026, 06:33 WIB">51 MEMBER AKTIF • DIPERBARUI 23 Dec 2026, 06:33 WIB</span></div>
   </div>
 
   <section>
-    <div class="kicker">Lewat bot toko</div>
-    <h2>Bot Toko — @taratechstudio_bot</h2>
-    <div class="count">Akses channel, jam habis dihitung sejak gabung channel. Link guest pass masuk channel privat.</div>
+    <div class="kicker" data-i18n-id="Lewat bot toko" data-i18n-en="Via shop bot">Lewat bot toko</div>
+    <h2 data-i18n-id="Bot Toko — @taratechstudio_bot" data-i18n-en="Shop Bot — @taratechstudio_bot">Bot Toko — @taratechstudio_bot</h2>
+    <div class="count" data-i18n-id="Akses channel, jam habis dihitung sejak gabung channel. Link guest pass masuk channel privat." data-i18n-en="Channel access, expiry counts from joining the channel. Guest pass links go into the private channel.">Akses channel, jam habis dihitung sejak gabung channel. Link guest pass masuk channel privat.</div>
       <div class="row" data-exp="1797997479">
         <div class="who"><div class="name">@-••••</div><div class="uid">ID 826••••20</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 10:44 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 10:44">habis 23 Dec 2026 10:44 WIB</div></div>
       </div>
       <div class="row" data-exp="1798033540">
         <div class="who"><div class="name">@wh•••••••i</div><div class="uid">ID 148••••26</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 20:45 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 20:45">habis 23 Dec 2026 20:45 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798041840">
+        <div class="who"><div class="name">@pa•••••••••••y</div><div class="uid">ID 625••••84</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 23:04">habis 23 Dec 2026 23:04 WIB</div></div>
       </div>
       <div class="row" data-exp="1798423336">
         <div class="who"><div class="name">@Ra•••e</div><div class="uid">ID 906••••89</div></div>
-        <div class="badge">1 Minggu</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 28 Dec 2026 09:02 WIB</div></div>
+        <div class="badge" data-tier-days="7" data-tier-case="title">1 Minggu</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="28 Dec 2026 09:02">habis 28 Dec 2026 09:02 WIB</div></div>
       </div>
       <div class="row" data-exp="1798538493">
         <div class="who"><div class="name">@ca•••••y</div><div class="uid">ID 615••••30</div></div>
-        <div class="badge">1 Minggu</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 29 Dec 2026 17:01 WIB</div></div>
+        <div class="badge" data-tier-days="7" data-tier-case="title">1 Minggu</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="29 Dec 2026 17:01">habis 29 Dec 2026 17:01 WIB</div></div>
       </div>
 
   </section>
 
   <section>
-    <div class="kicker">Lewat bot akses</div>
-    <h2>Bot Akses — @claude7dayslink_bot</h2>
-    <div class="count">Akses 24 jam, jam habis dihitung sejak pembayaran. Link guest pass masuk channel privat.</div>
-      <div class="row" data-exp="1797978565">
-        <div class="who"><div class="name">@ar•••••••f</div><div class="uid">ID 152••••06</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 05:29 WIB</div></div>
-      </div>
-      <div class="row" data-exp="1797979969">
-        <div class="who"><div class="name">@nu••••••0</div><div class="uid">ID 756••••84</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 05:52 WIB</div></div>
-      </div>
+    <div class="kicker" data-i18n-id="Lewat bot akses" data-i18n-en="Via access bot">Lewat bot akses</div>
+    <h2 data-i18n-id="Bot Akses — @claude7dayslink_bot" data-i18n-en="Access Bot — @claude7dayslink_bot">Bot Akses — @claude7dayslink_bot</h2>
+    <div class="count" data-i18n-id="Akses 24 jam, jam habis dihitung sejak pembayaran. Link guest pass masuk channel privat." data-i18n-en="24-hour access, expiry counts from payment. Guest pass links go into the private channel.">Akses 24 jam, jam habis dihitung sejak pembayaran. Link guest pass masuk channel privat.</div>
       <div class="row" data-exp="1797986045">
         <div class="who"><div class="name">@In••••••••••••••s</div><div class="uid">ID 571••••61</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 07:34 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 07:34">habis 23 Dec 2026 07:34 WIB</div></div>
       </div>
       <div class="row" data-exp="1797987071">
         <div class="who"><div class="name">@da••••g</div><div class="uid">ID 582••••97</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 07:51 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 07:51">habis 23 Dec 2026 07:51 WIB</div></div>
       </div>
       <div class="row" data-exp="1797987378">
         <div class="who"><div class="name">@fs••r</div><div class="uid">ID 121••••17</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 07:56 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 07:56">habis 23 Dec 2026 07:56 WIB</div></div>
       </div>
       <div class="row" data-exp="1797988725">
         <div class="who"><div class="name">@Sa••••0</div><div class="uid">ID 582••••15</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 08:18 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 08:18">habis 23 Dec 2026 08:18 WIB</div></div>
       </div>
       <div class="row" data-exp="1797989442">
         <div class="who"><div class="name">@wi•••••••1</div><div class="uid">ID 886••••22</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 08:30 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 08:30">habis 23 Dec 2026 08:30 WIB</div></div>
       </div>
       <div class="row" data-exp="1797989763">
         <div class="who"><div class="name">@ga••••0</div><div class="uid">ID 135••••02</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 08:36 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 08:36">habis 23 Dec 2026 08:36 WIB</div></div>
       </div>
       <div class="row" data-exp="1797990673">
         <div class="who"><div class="name">@Ed•••••••••l</div><div class="uid">ID 646••••59</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 08:51 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 08:51">habis 23 Dec 2026 08:51 WIB</div></div>
       </div>
       <div class="row" data-exp="1797993279">
         <div class="who"><div class="name">@Me••••9</div><div class="uid">ID 698••••39</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 09:34 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 09:34">habis 23 Dec 2026 09:34 WIB</div></div>
       </div>
       <div class="row" data-exp="1797993515">
         <div class="who"><div class="name">@Fa••••••6</div><div class="uid">ID 532••••56</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 09:38 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 09:38">habis 23 Dec 2026 09:38 WIB</div></div>
       </div>
       <div class="row" data-exp="1797996180">
         <div class="who"><div class="name">@ml•••••j</div><div class="uid">ID 193••••03</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 10:23 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 10:23">habis 23 Dec 2026 10:23 WIB</div></div>
       </div>
       <div class="row" data-exp="1797999888">
         <div class="who"><div class="name">@Ve••••z</div><div class="uid">ID 691••••38</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 11:24 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 11:24">habis 23 Dec 2026 11:24 WIB</div></div>
       </div>
       <div class="row" data-exp="1798000302">
         <div class="who"><div class="name">@de••••••o</div><div class="uid">ID 127••••73</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 11:31 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 11:31">habis 23 Dec 2026 11:31 WIB</div></div>
       </div>
       <div class="row" data-exp="1798000315">
         <div class="who"><div class="name">@Cl••••••••••1</div><div class="uid">ID 723••••54</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 11:31 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 11:31">habis 23 Dec 2026 11:31 WIB</div></div>
       </div>
       <div class="row" data-exp="1798000634">
         <div class="who"><div class="name">@ra•••••y</div><div class="uid">ID 633••••03</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 11:37 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 11:37">habis 23 Dec 2026 11:37 WIB</div></div>
       </div>
       <div class="row" data-exp="1798002576">
         <div class="who"><div class="name">@Ni••••</div><div class="uid">ID 727••••58</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 12:09 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 12:09">habis 23 Dec 2026 12:09 WIB</div></div>
       </div>
       <div class="row" data-exp="1798004042">
         <div class="who"><div class="name">@al•••••••••y</div><div class="uid">ID 530••••73</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 12:34 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 12:34">habis 23 Dec 2026 12:34 WIB</div></div>
       </div>
       <div class="row" data-exp="1798010231">
         <div class="who"><div class="name">@Bi•••••••h</div><div class="uid">ID 706••••19</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 14:17 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 14:17">habis 23 Dec 2026 14:17 WIB</div></div>
       </div>
       <div class="row" data-exp="1798011952">
         <div class="who"><div class="name">@vo•••c</div><div class="uid">ID 446••••99</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 14:45 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 14:45">habis 23 Dec 2026 14:45 WIB</div></div>
       </div>
       <div class="row" data-exp="1798012644">
         <div class="who"><div class="name">@Gi••e</div><div class="uid">ID 748••••73</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 14:57 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 14:57">habis 23 Dec 2026 14:57 WIB</div></div>
       </div>
       <div class="row" data-exp="1798012885">
         <div class="who"><div class="name">@Mu•••s</div><div class="uid">ID 627••••09</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 15:01 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 15:01">habis 23 Dec 2026 15:01 WIB</div></div>
       </div>
       <div class="row" data-exp="1798014982">
         <div class="who"><div class="name">@Fm•••••r</div><div class="uid">ID 751••••33</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 15:36 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 15:36">habis 23 Dec 2026 15:36 WIB</div></div>
       </div>
       <div class="row" data-exp="1798015099">
         <div class="who"><div class="name">@ꦥꦲ••••</div><div class="uid">ID 805••••10</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 15:38 WIB</div></div>
-      </div>
-      <div class="row" data-exp="1798015991">
-        <div class="who"><div class="name">@ky••••••3</div><div class="uid">ID 634••••30</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 15:53 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 15:38">habis 23 Dec 2026 15:38 WIB</div></div>
       </div>
       <div class="row" data-exp="1798016638">
         <div class="who"><div class="name">@ro••••••z</div><div class="uid">ID 720••••75</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 16:03 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 16:03">habis 23 Dec 2026 16:03 WIB</div></div>
       </div>
       <div class="row" data-exp="1798017964">
         <div class="who"><div class="name">@🫥••••</div><div class="uid">ID 898••••08</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 16:26 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 16:26">habis 23 Dec 2026 16:26 WIB</div></div>
       </div>
       <div class="row" data-exp="1798017973">
         <div class="who"><div class="name">@me•••d</div><div class="uid">ID 691••••97</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 16:26 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 16:26">habis 23 Dec 2026 16:26 WIB</div></div>
       </div>
       <div class="row" data-exp="1798018907">
         <div class="who"><div class="name">@ma••••d</div><div class="uid">ID 131••••68</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 16:41 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 16:41">habis 23 Dec 2026 16:41 WIB</div></div>
       </div>
       <div class="row" data-exp="1798018913">
         <div class="who"><div class="name">@il•••••••••h</div><div class="uid">ID 516••••70</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 16:41 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 16:41">habis 23 Dec 2026 16:41 WIB</div></div>
       </div>
       <div class="row" data-exp="1798019861">
         <div class="who"><div class="name">@Mm•••x</div><div class="uid">ID 800••••31</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 16:57 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 16:57">habis 23 Dec 2026 16:57 WIB</div></div>
       </div>
       <div class="row" data-exp="1798020145">
         <div class="who"><div class="name">@N0•••v</div><div class="uid">ID 125••••21</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 17:02 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 17:02">habis 23 Dec 2026 17:02 WIB</div></div>
       </div>
       <div class="row" data-exp="1798020405">
         <div class="who"><div class="name">@ar•••••••i</div><div class="uid">ID 797••••24</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 17:06 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 17:06">habis 23 Dec 2026 17:06 WIB</div></div>
       </div>
       <div class="row" data-exp="1798020417">
         <div class="who"><div class="name">@Sa••••••••g</div><div class="uid">ID 733••••41</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 17:06 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 17:06">habis 23 Dec 2026 17:06 WIB</div></div>
       </div>
       <div class="row" data-exp="1798020603">
         <div class="who"><div class="name">@sa•••••••••••1</div><div class="uid">ID 131••••95</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 17:10 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 17:10">habis 23 Dec 2026 17:10 WIB</div></div>
       </div>
       <div class="row" data-exp="1798021619">
         <div class="who"><div class="name">@fk••y</div><div class="uid">ID 170••••73</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 17:26 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 17:26">habis 23 Dec 2026 17:26 WIB</div></div>
       </div>
       <div class="row" data-exp="1798023045">
         <div class="who"><div class="name">@re••••a</div><div class="uid">ID 954••••14</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 17:50 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 17:50">habis 23 Dec 2026 17:50 WIB</div></div>
       </div>
       <div class="row" data-exp="1798023769">
         <div class="who"><div class="name">@di••••••y</div><div class="uid">ID 505••••38</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 18:02 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 18:02">habis 23 Dec 2026 18:02 WIB</div></div>
       </div>
       <div class="row" data-exp="1798026853">
         <div class="who"><div class="name">@yo••••••9</div><div class="uid">ID 704••••19</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 18:54 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 18:54">habis 23 Dec 2026 18:54 WIB</div></div>
       </div>
       <div class="row" data-exp="1798036064">
         <div class="who"><div class="name">@Al••••••••••••t</div><div class="uid">ID 673••••17</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 21:27 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 21:27">habis 23 Dec 2026 21:27 WIB</div></div>
       </div>
       <div class="row" data-exp="1798038025">
         <div class="who"><div class="name">@Za••n</div><div class="uid">ID 897••••62</div></div>
-        <div class="badge">24 Jam</div>
-        <div class="when"><div class="left">—</div><div class="exp">habis 23 Dec 2026 22:00 WIB</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 22:00">habis 23 Dec 2026 22:00 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798041121">
+        <div class="who"><div class="name">@yr•••••z</div><div class="uid">ID 612••••91</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 22:52">habis 23 Dec 2026 22:52 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798041463">
+        <div class="who"><div class="name">@nf••••s</div><div class="uid">ID 671••••35</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 22:57">habis 23 Dec 2026 22:57 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798041825">
+        <div class="who"><div class="name">@ky••••••3</div><div class="uid">ID 634••••30</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 23:03">habis 23 Dec 2026 23:03 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798041952">
+        <div class="who"><div class="name">@fa•••••••s</div><div class="uid">ID 685••••10</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 23:05">habis 23 Dec 2026 23:05 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798042625">
+        <div class="who"><div class="name">@Ar•••a</div><div class="uid">ID 100••••10</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 23:17">habis 23 Dec 2026 23:17 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798044612">
+        <div class="who"><div class="name">@nz••••a</div><div class="uid">ID 214••••98</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="23 Dec 2026 23:50">habis 23 Dec 2026 23:50 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798047616">
+        <div class="who"><div class="name">@Da••a</div><div class="uid">ID 897••••41</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="24 Dec 2026 00:40">habis 24 Dec 2026 00:40 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798051035">
+        <div class="who"><div class="name">@It••••••p</div><div class="uid">ID 108••••23</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="24 Dec 2026 01:37">habis 24 Dec 2026 01:37 WIB</div></div>
       </div>
 
   </section>
 
-  <p class="note">Sisa waktu dihitung langsung di browser kamu dari jam habis tiap member, jadi angkanya bergerak terus. Daftar ini diperbarui berkala dari data toko — member yang baru join atau sudah habis akan muncul di pembaruan berikutnya. Mau gabung? Order lewat bot @taratechstudio_bot atau @claude7dayslink_bot.</p>
+  <p class="note" data-i18n-id="Sisa waktu dihitung langsung di browser kamu dari jam habis tiap member, jadi angkanya bergerak terus. Daftar ini diperbarui berkala dari data toko — member yang baru join atau sudah habis akan muncul di pembaruan berikutnya. Mau gabung? Order lewat bot @taratechstudio_bot atau @claude7dayslink_bot." data-i18n-en="Remaining time is calculated live in your browser from each member's expiry, so the numbers keep moving. This list is refreshed periodically from shop data — members who just joined or expired will show up in the next refresh. Want to join? Order via @taratechstudio_bot or @claude7dayslink_bot.">Sisa waktu dihitung langsung di browser kamu dari jam habis tiap member, jadi angkanya bergerak terus. Daftar ini diperbarui berkala dari data toko — member yang baru join atau sudah habis akan muncul di pembaruan berikutnya. Mau gabung? Order lewat bot @taratechstudio_bot atau @claude7dayslink_bot.</p>
 </div>
 <script>
+(function(){
+  var KEY='tt-lang';
+  var TIERS={1:['24 Jam','24 Hours'],7:['1 Minggu','1 Week'],30:['1 Bulan','1 Month']};
+  function tierLabel(d,l,up){
+    var t;
+    if(d>=365) t='Lifetime';
+    else if(TIERS[d]) t=(l==='en'?TIERS[d][1]:TIERS[d][0]);
+    else t=(l==='en'?d+' Days':d+' Hari');
+    return up? t.toUpperCase() : t;
+  }
+  function detect(){
+    try{ var s=localStorage.getItem(KEY); if(s==='id'||s==='en') return s; }catch(e){}
+    return ((navigator.language||'id').toLowerCase().indexOf('en')===0)?'en':'id';
+  }
+  function apply(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-i18n-id]').forEach(function(el){
+      var v=el.getAttribute(l==='en'?'data-i18n-en':'data-i18n-id');
+      if(v!==null) el.innerHTML=v;
+    });
+    document.querySelectorAll('[data-tier-days]').forEach(function(el){
+      el.textContent=tierLabel(parseInt(el.getAttribute('data-tier-days'),10)||0,l,
+        el.getAttribute('data-tier-case')==='upper');
+    });
+    document.querySelectorAll('[data-exp-fmt]').forEach(function(el){
+      el.textContent=(l==='en'?'expires ':'habis ')+el.getAttribute('data-exp-fmt')+' WIB';
+    });
+    var t=document.documentElement.getAttribute(l==='en'?'data-title-en':'data-title-id');
+    if(t) document.title=t;
+    document.querySelectorAll('.lang-switch button').forEach(function(b){
+      b.classList.toggle('on',b.getAttribute('data-lang')===l);
+    });
+    try{ localStorage.setItem(KEY,l); }catch(e){}
+    window.ttLang=l;
+  }
+  window.ttSetLang=apply;
+  apply(detect());
+})();
+</script>
+<script>
+  var U = {id: {d: ' hari ', h: ' jam ', m: ' mnt', x: 'habis'}, en: {d: ' days ', h: ' hrs ', m: ' min', x: 'expired'}};
   function tick() {
+    var u = U[window.ttLang || document.documentElement.lang] || U.id;
     var now = Date.now() / 1000;
     document.querySelectorAll('.row').forEach(function (row) {
       var exp = parseInt(row.getAttribute('data-exp'), 10);
       var left = row.querySelector('.left');
       var secs = exp - now;
       if (secs <= 0) {
-        left.textContent = 'habis';
+        left.textContent = u.x;
         row.classList.add('expired');
         return;
       }
@@ -341,8 +417,8 @@
       var h = Math.floor((secs % 86400) / 3600);
       var m = Math.floor((secs % 3600) / 60);
       left.textContent = d > 0
-        ? (h > 0 ? d + ' hari ' + h + ' jam' : d + ' hari ' + m + ' mnt')
-        : (h > 0 ? h + ' jam ' + m + ' mnt' : m + ' mnt');
+        ? (h > 0 ? d + u.d + h + u.h : d + u.d + m + u.m)
+        : (h > 0 ? h + u.h + m + u.m : m + u.m);
     });
   }
   tick();
