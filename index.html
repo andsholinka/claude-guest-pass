@@ -19,10 +19,10 @@
 <link rel="apple-touch-icon" href="/favicon-7d.png">
 <!--
   ANGKA LIVE DI HALAMAN INI ADALAH SNAPSHOT, bukan data real-time.
-  Diperbarui manual 22 Des 2026, 17:58 WIB dari DB toko:
-  - Kode ketemu hari ini: SELECT COUNT(*) FROM referral_posts WHERE posted_at >= unixepoch awal hari WIB (hasil: 82)
-  - Jam link terakhir: posted_at terbaru hari ini (17:12 WIB)
-  - Member aktif: 42 pembeli aktif unik (tanpa Andrey) — shop DB 5 + access DB 37, dedup per user_id
+  Diperbarui manual 22 Des 2026, 22:40 WIB dari DB toko:
+  - Kode ketemu hari ini: SELECT COUNT(*) FROM referral_posts WHERE posted_at >= unixepoch awal hari WIB (hasil: 156)
+  - Jam link terakhir: posted_at terbaru hari ini (22:35 WIB)
+  - Member aktif: 45 pembeli aktif unik (tanpa Andrey) — shop DB 4 + access DB 41, dedup per user_id
   - Ticker: 8 member terbaru (urut mulai akses DESC), username Telegram disamarkan
     seperti halaman member (mask_name) + tier-nya, BUKAN jam link lagi (sejak 22 Des 16:47 WIB)
   Refresh bareng "update member web": hitung ulang angka di atas, ganti
@@ -46,7 +46,9 @@
   /* ---- header ---- */
   header.nav { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: rgba(12,10,8,.94); backdrop-filter: blur(8px); z-index: 10; }
   header.nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-top: 14px; padding-bottom: 14px; }
-  .brand { font-family: Archivo, sans-serif; font-weight: 900; font-size: 19px; letter-spacing: -.01em; text-decoration: none; color: var(--ink); }
+  .brand { font-family: Archivo, sans-serif; font-weight: 900; font-size: 19px; letter-spacing: -.01em; text-decoration: none; color: var(--ink); display: inline-flex; align-items: center; }
+  .brand-icon { width: 32px; height: 32px; display: block; flex: none; position: relative; z-index: 0; }
+  .brand-text { position: relative; z-index: 1; margin-left: -12px; }
   .brand em { font-style: normal; color: var(--orange); }
   .brand small { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 11px; color: var(--muted); letter-spacing: .14em; margin-left: 6px; }
   .nav-right { display: flex; align-items: center; gap: 16px; }
@@ -168,7 +170,7 @@
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="/">Tara<em>Tech</em><small>STUDIO</small></a>
+  <a class="brand" href="/"><img class="brand-icon" src="/icon-robot-anim.png" alt="" width="32" height="32"><span class="brand-text">Tara<em>Tech</em><small>STUDIO</small></span></a>
   <div class="nav-right">
     <span class="live-pill"><span class="dot"></span>LIVE · BERBURU 24 JAM</span>
     <a class="nav-cta" href="https://t.me/taratechstudio_bot">Order Sekarang</a>
@@ -189,32 +191,32 @@
     </div>
     <aside class="live-panel" aria-label="Pantauan langsung">
       <h2><span class="dot"></span>PANTAUAN LANGSUNG</h2>
-      <div class="live-row"><span class="k">KODE KETEMU HARI INI</span><span class="v">82</span></div>
-      <div class="live-row"><span class="k">TERAKHIR MASUK CHANNEL</span><span class="v">17:12 <small>WIB</small></span></div>
-      <div class="live-row"><span class="k">MEMBER AKTIF</span><span class="v">42</span></div>
+      <div class="live-row"><span class="k">KODE KETEMU HARI INI</span><span class="v">156</span></div>
+      <div class="live-row"><span class="k">TERAKHIR MASUK CHANNEL</span><span class="v">22:35 <small>WIB</small></span></div>
+      <div class="live-row"><span class="k">MEMBER AKTIF</span><span class="v">45</span></div>
       <div class="live-row"><span class="k">INTERVAL CARI</span><span class="v">1 <small>menit</small></span></div>
-      <div class="live-stamp">Diperbarui 22 Des 2026, 17:58 WIB — angka berubah tiap ada link baru.</div>
+      <div class="live-stamp">Diperbarui 22 Des 2026, 22:40 WIB — angka berubah tiap ada link baru.</div>
     </aside>
   </div>
 </div>
 
 <div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span><b>● @Za••n</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @Al••••••••••••t</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @wh•••••••i</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @yo••••••9</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @di••••••y</b> — 24 JAM</span><span><i>///</i></span>
   <span><b>● @re••••a</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @ti••••i</b> — 1 MINGGU</span><span><i>///</i></span>
   <span><b>● @fk••y</b> — 24 JAM</span><span><i>///</i></span>
   <span><b>● @sa•••••••••••1</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @Sa••••••••g</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @ar•••••••i</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @N0•••v</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @ca•••••y</b> — 1 MINGGU</span><span><i>///</i></span>
+  <span><b>● @Za••n</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @Al••••••••••••t</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @wh•••••••i</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @yo••••••9</b> — 24 JAM</span><span><i>///</i></span>
+  <span><b>● @di••••••y</b> — 24 JAM</span><span><i>///</i></span>
   <span><b>● @re••••a</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @ti••••i</b> — 1 MINGGU</span><span><i>///</i></span>
   <span><b>● @fk••y</b> — 24 JAM</span><span><i>///</i></span>
   <span><b>● @sa•••••••••••1</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @Sa••••••••g</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @ar•••••••i</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @N0•••v</b> — 24 JAM</span><span><i>///</i></span>
-  <span><b>● @ca•••••y</b> — 1 MINGGU</span><span><i>///</i></span>
 </div></div>
 
 <div class="wrap">
@@ -265,7 +267,7 @@
     <div class="kicker">03 — Kenapa TaraTech</div>
     <p class="manifesto">Linknya mati dalam hitungan menit. Kamu nggak perlu begadang mantengin timeline — <em>kami yang begadang.</em></p>
     <div class="why">
-      <div class="row"><div class="tag">DICARI / 24 JAM</div><p>Pencarian otomatis jalan terus dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap — <b>hari ini saja sudah 82 kode ketemu.</b></p></div>
+      <div class="row"><div class="tag">DICARI / 24 JAM</div><p>Pencarian otomatis jalan terus dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap — <b>hari ini saja sudah 156 kode ketemu.</b></p></div>
       <div class="row"><div class="tag">DIKIRIM / DETIK KETEMU</div><p>Link baru langsung masuk channel begitu ketemu. Nggak nunggu admin online, nggak antre DM — <b>satu tempat, semua member dapat barengan.</b></p></div>
       <div class="row"><div class="tag">TANPA / LANGGANAN PRO</div><p>Kamu bayar aksesnya aja, bukan Pro $20/bulan. Klaim trial 7 harinya gratis — <b>batalkan sebelum hari ke-7.</b></p></div>
     </div>
