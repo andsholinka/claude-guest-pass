@@ -4,182 +4,286 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Claude Pro 7 Hari Gratis — Guest Pass by TaraTech</title>
-<meta name="description" content="Link guest pass Claude Pro 7 hari dicari tiap menit dan dikirim langsung ke kamu. Order akses channel, klaim siapa cepat dia dapat.">
+<meta name="description" content="Link guest pass Claude Pro 7 hari dicari tiap menit dan langsung masuk channel. Order akses channel, klaim siapa cepat dia dapat.">
+<!--
+  ANGKA LIVE DI HALAMAN INI ADALAH SNAPSHOT, bukan data real-time.
+  Diperbarui manual 22 Des 2026, 15:46 WIB dari DB toko:
+  - Kode ketemu hari ini: SELECT COUNT(*) FROM referral_posts WHERE posted_at >= unixepoch awal hari WIB (hasil: 76)
+  - Jam link terakhir: 8 posted_at terbaru hari ini (15:43, 15:43, 15:43, 15:42, 15:35, 15:29, 15:03, 15:01)
+  - Member aktif: audit getChatMember 22 Des 15:04 WIB, 26 pembeli aktif (tanpa Andrey)
+  Refresh bareng "update member web": hitung ulang tiga angka di atas, ganti
+  di panel PANTAUAN LANGSUNG + ticker + statistik bukti, lalu push.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
-    --bg: #0f172a; --bg2: #111c33; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8;
-    --accent: #22c55e; --accent2: #38bdf8; --border: #334155; --gold: #fbbf24;
-    --claude: #d97757;
+    --bg: #0c0a08; --panel: #14110d; --line: #2b251d; --ink: #f3f0e9; --muted: #a89f8f;
+    --orange: #e07856; --green: #4ade80; --amber: #e8b44a;
   }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    background: var(--bg); color: var(--text); line-height: 1.6;
-  }
-  a { color: var(--accent2); }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  body { background: var(--bg); color: var(--ink); line-height: 1.55;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+  a { color: var(--orange); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
 
-  header.nav { padding: 18px 0; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(15,23,42,.92); backdrop-filter: blur(8px); z-index: 10; }
-  header.nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .brand { font-weight: 800; font-size: 18px; text-decoration: none; color: var(--text); }
-  .brand span { color: var(--accent); }
-  nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
-  nav a:hover { color: var(--text); }
-  .nav-cta { background: var(--accent); color: #052e16; font-weight: 800; padding: 8px 16px; border-radius: 999px; text-decoration: none; font-size: 14px; margin-left: 18px; }
+  /* ---- header ---- */
+  header.nav { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: rgba(12,10,8,.94); backdrop-filter: blur(8px); z-index: 10; }
+  header.nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-top: 14px; padding-bottom: 14px; }
+  .brand { font-family: Archivo, sans-serif; font-weight: 900; font-size: 19px; letter-spacing: -.01em; text-decoration: none; color: var(--ink); }
+  .brand em { font-style: normal; color: var(--orange); }
+  .brand small { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 11px; color: var(--muted); letter-spacing: .14em; margin-left: 6px; }
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  .live-pill { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .1em; color: var(--green); display: flex; align-items: center; gap: 7px; white-space: nowrap; }
+  .live-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+  .nav-cta { background: var(--orange); color: #1c0d06; font-weight: 800; padding: 9px 18px; border-radius: 6px; text-decoration: none; font-size: 14px; white-space: nowrap; }
 
-  .hero { padding: 64px 0 40px; text-align: center; }
-  .eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--claude); border: 1px solid #7c2d12; background: #43140733; padding: 6px 14px; border-radius: 999px; }
-  .hero h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin-top: 20px; text-wrap: balance; }
-  .hero h1 em { font-style: normal; color: var(--accent); }
-  .hero .lead { font-size: 1.15rem; color: #cbd5e1; margin: 18px auto 0; max-width: 640px; }
-  .cta { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; justify-content: center; }
-  .btn { display: inline-block; background: var(--accent); color: #052e16; font-weight: 800; padding: 14px 26px; border-radius: 12px; text-decoration: none; font-size: 16px; }
-  .btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  /* ---- hero ---- */
+  .hero { display: grid; grid-template-columns: 1.55fr 1fr; gap: 44px; padding: 68px 0 52px; align-items: start; }
+  .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .16em; color: var(--orange); text-transform: uppercase; }
+  .hero h1 { font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(42px, 6.4vw, 76px); line-height: .98; letter-spacing: -.02em; text-transform: uppercase; margin-top: 16px; text-wrap: balance; }
+  .hero h1 em { font-style: normal; color: var(--orange); }
+  .hero .lead { font-size: 17px; color: #cfc9bc; margin-top: 20px; max-width: 560px; }
+  .hero .lead b { color: var(--ink); }
+  .cta-row { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; align-items: center; }
+  .btn { display: inline-block; background: var(--orange); color: #1c0d06; font-weight: 800; padding: 15px 26px; border-radius: 6px; text-decoration: none; font-size: 16px; }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
   .btn.tele { background: #229ed9; color: #fff; }
-  .trust { font-size: 14px; color: var(--muted); margin-top: 18px; }
-  .trust .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-right: 6px; animation: pulse 2s infinite; }
-  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+  .hero-note { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); margin-top: 16px; }
+  .hero-note a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 
-  section { padding: 44px 0; }
-  section h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 800; margin-bottom: 8px; text-align: center; text-wrap: balance; }
-  section .sub { color: var(--muted); text-align: center; max-width: 620px; margin: 0 auto 28px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
-  .card .ico { font-size: 28px; }
-  .card h3 { font-size: 18px; margin: 10px 0 6px; }
-  .card p { color: #cbd5e1; font-size: 15px; }
+  /* live panel */
+  .live-panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 20px 14px; position: relative; overflow: hidden; }
+  .live-panel::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--green); opacity: .85; }
+  .live-panel h2 { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .16em; color: var(--green); display: flex; align-items: center; gap: 8px; }
+  .live-panel h2 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 1.8s infinite; }
+  .live-row { display: flex; justify-content: space-between; gap: 12px; padding: 13px 0; border-top: 1px solid var(--line); }
+  .live-row:first-of-type { margin-top: 12px; }
+  .live-row .k { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+  .live-row .v { font-family: Archivo, sans-serif; font-weight: 800; font-size: 20px; text-align: right; }
+  .live-row .v small { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 12px; color: var(--muted); }
+  .live-stamp { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--muted); padding: 10px 0 4px; }
 
-  .steps { counter-reset: step; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-  .step { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; position: relative; }
-  .step::before { counter-increment: step; content: counter(step); display: inline-block; width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 50%; background: var(--accent); color: #052e16; font-weight: 800; margin-bottom: 12px; }
-  .step h3 { font-size: 18px; margin-bottom: 6px; }
-  .step p { color: #cbd5e1; font-size: 15px; }
+  /* ---- ticker ---- */
+  .ticker { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 12px 0; background: var(--panel); }
+  .ticker-track { display: flex; gap: 0; width: max-content; animation: tick 36s linear infinite; }
+  .ticker span { font-family: "JetBrains Mono", monospace; font-size: 13px; letter-spacing: .08em; color: var(--muted); white-space: nowrap; padding-right: 12px; }
+  .ticker span b { color: var(--green); font-weight: 700; }
+  .ticker span i { font-style: normal; color: var(--orange); }
+  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-  .tier { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px 20px; text-align: center; display: flex; flex-direction: column; }
-  .tier.hot { border-color: var(--accent); position: relative; }
-  .tier.hot::before { content: "PALING LARIS"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--accent); color: #052e16; font-size: 11px; font-weight: 800; letter-spacing: .06em; padding: 3px 12px; border-radius: 999px; white-space: nowrap; }
-  .tier h3 { font-size: 20px; }
-  .tier .dur { color: var(--muted); font-size: 14px; margin: 4px 0 14px; }
-  .tier ul { list-style: none; text-align: left; font-size: 14px; color: #cbd5e1; margin-bottom: 18px; flex: 1; }
-  .tier ul li { padding: 4px 0 4px 24px; position: relative; }
-  .tier ul li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
-  .tier .btn { width: 100%; padding: 12px; font-size: 15px; }
+  /* ---- sections ---- */
+  section { padding: 56px 0 8px; }
+  .kicker { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .16em; color: var(--orange); text-transform: uppercase; }
+  section h2 { font-family: Archivo, sans-serif; font-weight: 800; font-size: clamp(26px, 4vw, 36px); letter-spacing: -.01em; margin: 10px 0 6px; }
+  section .sub { color: var(--muted); max-width: 640px; margin-bottom: 30px; }
 
-  .proof { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-  .proof .stats { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
-  .stat { text-align: center; padding: 8px 20px; }
-  .stat b { display: block; font-size: 30px; color: var(--accent); }
-  .stat span { color: var(--muted); font-size: 14px; }
+  .steps .step { display: grid; grid-template-columns: 72px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .steps .step:last-child { border-bottom: 1px solid var(--line); }
+  .step .num { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 15px; color: var(--orange); padding-top: 4px; }
+  .step h3 { font-family: Archivo, sans-serif; font-weight: 800; font-size: 20px; margin-bottom: 4px; }
+  .step p { color: #cfc9bc; font-size: 15px; max-width: 640px; }
+  .step p b { color: var(--ink); }
 
-  .faq details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin-bottom: 12px; }
-  .faq summary { font-weight: 700; font-size: 16px; cursor: pointer; }
-  .faq p { color: #cbd5e1; font-size: 15px; margin-top: 8px; }
+  /* tiers as a table */
+  .tiers { border-top: 1px solid var(--line); }
+  .tier { display: grid; grid-template-columns: 150px 1fr 1.4fr auto; gap: 18px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .tier h3 { font-family: Archivo, sans-serif; font-weight: 800; font-size: 21px; }
+  .tier .dur { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); letter-spacing: .05em; }
+  .tier .get { color: #cfc9bc; font-size: 15px; }
+  .tier .get b { color: var(--ink); }
+  .tier .order { font-weight: 800; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 10px 18px; white-space: nowrap; font-size: 14px; }
+  .tier .order:hover { border-color: var(--orange); color: var(--orange); }
+  .tiers-note { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); margin-top: 14px; }
 
-  .final { text-align: center; padding: 56px 0 64px; }
-  .final h2 { font-size: clamp(26px, 5vw, 38px); }
-  footer { border-top: 1px solid var(--border); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  /* manifesto */
+  .manifesto { font-family: Archivo, sans-serif; font-weight: 800; font-size: clamp(24px, 3.6vw, 36px); line-height: 1.2; letter-spacing: -.01em; max-width: 860px; }
+  .manifesto em { font-style: normal; color: var(--orange); }
+  .why { margin-top: 34px; }
+  .why .row { display: grid; grid-template-columns: 170px 1fr; gap: 18px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .why .row:last-child { border-bottom: 1px solid var(--line); }
+  .why .tag { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 12px; letter-spacing: .12em; color: var(--green); padding-top: 3px; }
+  .why p { color: #cfc9bc; font-size: 15px; max-width: 640px; }
+  .why p b { color: var(--ink); }
+
+  /* proof */
+  .proof-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 8px; }
+  .proof-stats .stat { border: 1px solid var(--line); border-radius: 10px; padding: 22px; background: var(--panel); }
+  .proof-stats .stat b { display: block; font-family: Archivo, sans-serif; font-weight: 900; font-size: 44px; line-height: 1; color: var(--ink); }
+  .proof-stats .stat b small { font-size: 20px; color: var(--muted); }
+  .proof-stats .stat span { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); letter-spacing: .05em; display: block; margin-top: 10px; }
+  .proof-links { margin-top: 20px; font-size: 15px; color: var(--muted); }
+
+  /* faq */
+  .faq details { border-top: 1px solid var(--line); padding: 18px 0; }
+  .faq details:last-child { border-bottom: 1px solid var(--line); }
+  .faq summary { font-family: Archivo, sans-serif; font-weight: 800; font-size: 18px; cursor: pointer; list-style: none; display: flex; gap: 14px; align-items: baseline; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary .qn { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 13px; color: var(--orange); }
+  .faq p { color: #cfc9bc; font-size: 15px; margin-top: 10px; max-width: 680px; padding-left: 44px; }
+  .faq p b { color: var(--ink); }
+
+  .final { padding: 64px 0 72px; border-top: 1px solid var(--line); margin-top: 56px; }
+  .final h2 { font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(30px, 5vw, 52px); line-height: 1.02; letter-spacing: -.02em; text-transform: uppercase; max-width: 800px; }
+  .final h2 em { font-style: normal; color: var(--orange); }
+  .final p { color: var(--muted); margin: 16px 0 26px; max-width: 560px; }
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-family: "JetBrains Mono", monospace; font-size: 12px; }
+  footer a { color: var(--muted); }
   .sticky { display: none; }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 32px; padding: 48px 0 40px; }
+    .tier { grid-template-columns: 1fr 1fr; }
+    .tier .get { grid-column: 1 / -1; }
+    .proof-stats { grid-template-columns: 1fr; }
+    .why .row { grid-template-columns: 1fr; gap: 4px; }
+  }
   @media (max-width: 640px) {
-    .sticky { display: flex; position: fixed; left: 0; right: 0; bottom: 0; background: rgba(15,23,42,.97); border-top: 1px solid var(--border); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); gap: 10px; z-index: 20; }
-    .sticky .btn { flex: 1; text-align: center; padding: 12px; font-size: 15px; }
+    .live-pill { display: none; }
+    .tier { grid-template-columns: 1fr; gap: 6px; }
+    .tier .order { justify-self: start; }
+    .sticky { display: flex; position: fixed; left: 0; right: 0; bottom: 0; background: rgba(12,10,8,.97); border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); gap: 10px; z-index: 20; }
+    .sticky .btn { flex: 1; text-align: center; padding: 13px; font-size: 15px; }
     body { padding-bottom: 64px; }
   }
 </style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="/">Tara<span>Tech</span> Studio</a>
-  <nav><a href="#cara">Cara Kerja</a><a href="#paket">Paket</a><a href="#faq">FAQ</a><a class="nav-cta" href="https://t.me/taratechstudio_bot">Order Sekarang</a></nav>
+  <a class="brand" href="/">Tara<em>Tech</em><small>STUDIO</small></a>
+  <div class="nav-right">
+    <span class="live-pill"><span class="dot"></span>LIVE · BERBURU 24 JAM</span>
+    <a class="nav-cta" href="https://t.me/taratechstudio_bot">Order Sekarang</a>
+  </div>
 </div></header>
 
 <div class="wrap">
   <div class="hero">
-    <span class="eyebrow">Claude Pro 7 Hari • Guest Pass</span>
-    <h1>Claude Pro 7 Hari Gratis.<br><em>Linknya Dicariin Tiap Menit.</em></h1>
-    <p class="lead">Kami berburu link guest pass Claude Pro 7 hari dari Threads, X, dan web — begitu ada link baru, langsung dikirim ke channel dan DM kamu. Siapa cepat, dia dapat.</p>
-    <div class="cta">
-      <a class="btn tele" href="https://t.me/taratechstudio_bot">Order Akses — Bot Toko</a>
+    <div>
+      <div class="eyebrow">Guest Pass — Claude Pro 7 Hari</div>
+      <h1>Claude Pro 7 hari <em>gratis.</em> Linknya kami yang cariin.</h1>
+      <p class="lead">Kami berburu link guest pass dari Threads, X, dan web <b>tiap 1 menit</b> — begitu ketemu, langsung masuk channel privat. Kamu tinggal klaim. <b>Siapa cepat, dia dapat.</b></p>
+      <div class="cta-row">
+        <a class="btn" href="https://t.me/taratechstudio_bot">Order Akses — Bot Toko</a>
+        <a class="btn ghost" href="/member/">Lihat member aktif</a>
+      </div>
+      <p class="hero-note">Harga cek langsung di bot — klik order, harga &amp; QRIS muncul di sana.</p>
     </div>
-    <p class="trust"><span class="dot"></span>Link baru dicari otomatis tiap 1 menit • <a href="/member/">Lihat member aktif</a></p>
+    <aside class="live-panel" aria-label="Pantauan langsung">
+      <h2><span class="dot"></span>PANTAUAN LANGSUNG</h2>
+      <div class="live-row"><span class="k">KODE KETEMU HARI INI</span><span class="v">76</span></div>
+      <div class="live-row"><span class="k">TERAKHIR MASUK CHANNEL</span><span class="v">15:43 <small>WIB</small></span></div>
+      <div class="live-row"><span class="k">MEMBER AKTIF</span><span class="v">26</span></div>
+      <div class="live-row"><span class="k">INTERVAL CARI</span><span class="v">1 <small>menit</small></span></div>
+      <div class="live-stamp">Diperbarui 22 Des 2026, 15:46 WIB — angka berubah tiap ada link baru.</div>
+    </aside>
   </div>
+</div>
 
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span><b>● LINK BARU → CHANNEL</b> — 15:43 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:43 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:43 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:42 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:35 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:29 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:03 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:01 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:43 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:43 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:43 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:42 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:35 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:29 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:03 WIB</span><span><i>///</i></span>
+  <span><b>● LINK BARU → CHANNEL</b> — 15:01 WIB</span><span><i>///</i></span>
+</div></div>
+
+<div class="wrap">
   <section>
-    <h2>Kenapa lewat TaraTech?</h2>
-    <p class="sub">Link guest pass itu diperebutkan dan mati dalam hitungan menit. Kamu nggak perlu begadang mantengin timeline — kami yang begadang.</p>
-    <div class="grid">
-      <div class="card"><div class="ico">🔍</div><h3>Dicari tiap menit</h3><p>Pencarian otomatis jalan 24 jam dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap.</p></div>
-      <div class="card"><div class="ico">⚡</div><h3>Dikirim detik ketemu</h3><p>Link baru langsung diposting ke channel dan dikirim ke DM member aktif. Nggak perlu nunggu admin online.</p></div>
-      <div class="card"><div class="ico">💬</div><h3>Dua cara terima</h3><p>Gabung channel buat pantau semua link, atau terima link langsung di DM bot — pilih yang paling nyaman buat kamu.</p></div>
-      <div class="card"><div class="ico">💸</div><h3>Tanpa langganan Pro</h3><p>Kamu bayar aksesnya aja, bukan Pro $20/bulan. Klaim trial 7 harinya gratis, batalkan sebelum hari ke-7.</p></div>
-    </div>
-  </section>
-
-  <section id="cara">
-    <h2>Cara kerjanya gampang</h2>
-    <p class="sub">Tiga langkah, tanpa ribet.</p>
+    <div class="kicker">01 — Cara kerja</div>
+    <h2>Tiga langkah, tanpa ribet.</h2>
     <div class="steps">
-      <div class="step"><h3>Order akses</h3><p>Pilih paket 24 Jam, 1 Minggu, 1 Bulan, atau Lifetime di bot, bayar pakai QRIS. Harga cek langsung di bot.</p></div>
-      <div class="step"><h3>Link dikirim otomatis</h3><p>Selama masa aktif, setiap link guest pass baru langsung dikirim ke channel dan DM kamu begitu ketemu.</p></div>
-      <div class="step"><h3>Klaim secepatnya</h3><p>Buka linknya, klaim di akun Claude kamu yang belum pernah trial. Link publik cepat mati — yang cepat yang dapat.</p></div>
+      <div class="step"><div class="num">01</div><div><h3>Order akses di bot</h3><p>Pilih paket 24 Jam, 1 Minggu, 1 Bulan, atau Lifetime, bayar pakai QRIS. Begitu bayar terkonfirmasi, kamu dapat link gabung channel privat.</p></div></div>
+      <div class="step"><div class="num">02</div><div><h3>Masuk channel, tunggu linknya datang</h3><p>Selama masa aktif, <b>setiap link guest pass baru langsung masuk channel</b> begitu ketemu — detik itu juga, tanpa nunggu admin online.</p></div></div>
+      <div class="step"><div class="num">03</div><div><h3>Klaim secepatnya</h3><p>Buka linknya, klaim di akun Claude kamu yang belum pernah trial. Link publik cepat mati — <b>yang cepat yang dapat.</b></p></div></div>
     </div>
   </section>
 
   <section id="paket">
-    <h2>Pilih paket aksesmu</h2>
+    <div class="kicker">02 — Paket</div>
+    <h2>Pilih paket aksesmu.</h2>
     <p class="sub">Harga cek langsung di bot — klik paketnya, harga dan QRIS muncul di sana.</p>
     <div class="tiers">
       <div class="tier">
-        <h3>24 Jam</h3><div class="dur">Buat coba-coba dulu</div>
-        <ul><li>Link baru dikirim 24 jam</li><li>Via channel + DM bot</li><li>Bayar QRIS</li></ul>
-        <a class="btn" href="https://t.me/claude7dayslink_bot">Order 24 Jam</a>
+        <div><h3>24 Jam</h3><div class="dur">BUAT COBA-COBA DULU</div></div>
+        <div class="dur">MASA AKTIF<br>24 jam</div>
+        <div class="get">Semua link baru selama 24 jam, <b>langsung masuk channel privat.</b></div>
+        <a class="order" href="https://t.me/claude7dayslink_bot">Order 24 Jam →</a>
       </div>
       <div class="tier">
-        <h3>1 Minggu</h3><div class="dur">Buat yang serius berburu</div>
-        <ul><li>Link baru dikirim 7 hari</li><li>Via channel + DM bot</li><li>Bayar QRIS</li></ul>
-        <a class="btn" href="https://t.me/taratechstudio_bot">Order 1 Minggu</a>
+        <div><h3>1 Minggu</h3><div class="dur">BUAT YANG SERIUS BERBURU</div></div>
+        <div class="dur">MASA AKTIF<br>7 hari</div>
+        <div class="get">Semua link baru selama 7 hari, <b>langsung masuk channel privat.</b></div>
+        <a class="order" href="https://t.me/taratechstudio_bot">Order 1 Minggu →</a>
       </div>
       <div class="tier">
-        <h3>1 Bulan</h3><div class="dur">Buat yang nggak mau ketinggalan</div>
-        <ul><li>Link baru dikirim 30 hari</li><li>Via channel + DM bot</li><li>Bayar QRIS</li></ul>
-        <a class="btn" href="https://t.me/taratechstudio_bot">Order 1 Bulan</a>
+        <div><h3>1 Bulan</h3><div class="dur">BUAT YANG NGGAK MAU KETINGGALAN</div></div>
+        <div class="dur">MASA AKTIF<br>30 hari</div>
+        <div class="get">Semua link baru selama 30 hari, <b>langsung masuk channel privat.</b></div>
+        <a class="order" href="https://t.me/taratechstudio_bot">Order 1 Bulan →</a>
       </div>
       <div class="tier">
-        <h3>Lifetime</h3><div class="dur">Sekali bayar, selamanya</div>
-        <ul><li>Link baru dikirim tanpa batas</li><li>Via channel + DM bot</li><li>Bayar QRIS</li></ul>
-        <a class="btn" href="https://t.me/taratechstudio_bot">Order Lifetime</a>
+        <div><h3>Lifetime</h3><div class="dur">SEKALI BAYAR, SELAMANYA</div></div>
+        <div class="dur">MASA AKTIF<br>Tanpa batas</div>
+        <div class="get">Semua link baru <b>tanpa batas waktu</b>, langsung masuk channel privat.</div>
+        <a class="order" href="https://t.me/taratechstudio_bot">Order Lifetime →</a>
       </div>
     </div>
+    <p class="tiers-note">Semua paket dibayar sekali via QRIS di bot. Tidak ada biaya bulanan — yang bulanan itu Pro-nya Claude kalau kamu lupa batalkan trial.</p>
   </section>
-</div>
 
-<div class="proof"><section><div class="wrap">
-  <h2>Bukti, bukan janji</h2>
-  <p class="sub">Setiap pembelian ada struknya di channel update kami, dan daftar member aktif bisa dilihat siapa aja.</p>
-  <div class="stats">
-    <div class="stat"><b>1 menit</b><span>interval pencarian link</span></div>
-    <div class="stat"><b>24 jam</b><span>perburuan jalan terus</span></div>
-    <div class="stat"><b>7 hari</b><span>masa trial tiap guest pass</span></div>
-  </div>
-  <p class="sub" style="margin-top:20px"><a href="https://t.me/taratechupdate">Lihat bukti pembelian di @taratechupdate</a> &nbsp;•&nbsp; <a href="/member/">Lihat member aktif</a></p>
-</div></section></div>
+  <section>
+    <div class="kicker">03 — Kenapa TaraTech</div>
+    <p class="manifesto">Linknya mati dalam hitungan menit. Kamu nggak perlu begadang mantengin timeline — <em>kami yang begadang.</em></p>
+    <div class="why">
+      <div class="row"><div class="tag">DICARI / 24 JAM</div><p>Pencarian otomatis jalan terus dari Threads, X, dan web. Begitu ada postingan link baru, langsung ketangkap — <b>hari ini saja sudah 76 kode ketemu.</b></p></div>
+      <div class="row"><div class="tag">DIKIRIM / DETIK KETEMU</div><p>Link baru langsung masuk channel begitu ketemu. Nggak nunggu admin online, nggak antre DM — <b>satu tempat, semua member dapat barengan.</b></p></div>
+      <div class="row"><div class="tag">TANPA / LANGGANAN PRO</div><p>Kamu bayar aksesnya aja, bukan Pro $20/bulan. Klaim trial 7 harinya gratis — <b>batalkan sebelum hari ke-7.</b></p></div>
+    </div>
+  </section>
 
-<div class="wrap">
+  <section>
+    <div class="kicker">04 — Bukti</div>
+    <h2>Bukti, bukan janji.</h2>
+    <p class="sub">Setiap pembelian ada struknya di channel update kami, dan daftar member aktif bisa dilihat siapa aja.</p>
+    <div class="proof-stats">
+      <div class="stat"><b>76</b><span>KODE KETEMU HARI INI — 22 DES 2026</span></div>
+      <div class="stat"><b>26</b><span>MEMBER AKTIF SAAT INI</span></div>
+      <div class="stat"><b>1 <small>mnt</small></b><span>INTERVAL PENCARIAN LINK</span></div>
+    </div>
+    <p class="proof-links"><a href="https://t.me/taratechupdate">Lihat bukti pembelian di @taratechupdate</a> &nbsp;•&nbsp; <a href="/member/">Lihat member aktif</a></p>
+  </section>
+
   <section class="faq" id="faq">
-    <h2>Yang sering ditanya</h2>
+    <div class="kicker">05 — FAQ</div>
+    <h2>Yang sering ditanya.</h2>
     <p class="sub">Jujur aja, biar nggak ada yang kecewa.</p>
-    <details><summary>Apa itu guest pass Claude Pro?</summary><p>Undangan trial Claude Pro 7 hari dari pengguna Pro. Kamu klaim di akun Claude kamu, dan selama 7 hari itu kamu pakai semua fitur Pro — gratis.</p></details>
-    <details><summary>Apakah linknya pasti bisa diklaim?</summary><p>Tidak. Link guest pass itu publik dan diperebutkan — biasanya mati dalam hitungan menit karena sudah diklaim orang lain. Makanya kami kirim detik link ketemu, dan makin lama masa aktifmu, makin besar peluangmu dapat yang masih hidup.</p></details>
-    <details><summary>Butuh kartu kredit buat klaim?</summary><p>Ya. Claude minta kartu waktu klaim trial, dan akunmu harus yang belum pernah trial atau berlangganan. Penting: batalkan sebelum hari ke-7, kalau tidak trial berubah jadi Pro $20/bulan.</p></details>
-    <details><summary>Link dikirim ke mana?</summary><p>Ke channel Claude Guest Pass by TaraTech dan, kalau kamu order lewat bot DM, langsung ke chat bot itu. Selama masa aktif, setiap link baru nyampe otomatis.</p></details>
-    <details><summary>Kalau link sudah mati waktu saya buka?</summary><p>Tunggu link berikutnya — pencarian jalan tiap menit selama aksesmu aktif. Member 1 Minggu dan 1 Bulan biasanya dapat beberapa kali kesempatan.</p></details>
+    <details><summary><span class="qn">Q.01</span>Apa itu guest pass Claude Pro?</summary><p>Undangan trial Claude Pro 7 hari dari pengguna Pro. Kamu klaim di akun Claude kamu, dan selama 7 hari itu kamu pakai semua fitur Pro — gratis.</p></details>
+    <details><summary><span class="qn">Q.02</span>Apakah linknya pasti bisa diklaim?</summary><p><b>Tidak.</b> Link guest pass itu publik dan diperebutkan — biasanya mati dalam hitungan menit karena sudah diklaim orang lain. Makanya kami kirim detik link ketemu, dan makin lama masa aktifmu, makin besar peluangmu dapat yang masih hidup.</p></details>
+    <details><summary><span class="qn">Q.03</span>Butuh kartu kredit buat klaim?</summary><p>Ya. Claude minta kartu waktu klaim trial, dan akunmu harus yang belum pernah trial atau berlangganan. Penting: <b>batalkan sebelum hari ke-7</b>, kalau tidak trial berubah jadi Pro $20/bulan.</p></details>
+    <details><summary><span class="qn">Q.04</span>Link dikirim ke mana?</summary><p><b>Ke channel privat Claude Guest Pass by TaraTech.</b> Begitu order kamu aktif, kamu dapat link gabung channel — semua link baru masuk ke sana. Sejak 22 Des 2026 link tidak lagi dikirim lewat DM bot.</p></details>
+    <details><summary><span class="qn">Q.05</span>Kalau link sudah mati waktu saya buka?</summary><p>Tunggu link berikutnya — pencarian jalan tiap menit selama aksesmu aktif. Member 1 Minggu dan 1 Bulan biasanya dapat beberapa kali kesempatan.</p></details>
   </section>
 
   <div class="final">
-    <h2>Link berikutnya bisa muncul <em style="font-style:normal;color:var(--accent)">kapan aja.</em></h2>
-    <p class="sub" style="margin-top:10px">Amankan aksesmu sekarang, biar pas link baru muncul, kamulah yang pertama dapat.</p>
-    <div class="cta">
+    <h2>Link berikutnya bisa muncul <em>kapan aja.</em></h2>
+    <p>Amankan aksesmu sekarang, biar pas link baru muncul, kamulah yang pertama dapat.</p>
+    <div class="cta-row">
       <a class="btn tele" href="https://t.me/taratechstudio_bot">Order via Bot Toko</a>
       <a class="btn ghost" href="https://t.me/claude7dayslink_bot">Order via Bot DM</a>
     </div>
@@ -187,12 +291,12 @@
 </div>
 
 <footer><div class="wrap">
-  <div><strong style="color:var(--text)">TaraTech Studio</strong> — Claude Guest Pass by TaraTech</div>
-  <div><a href="https://t.me/taratechstudio_bot">Bot Toko</a> &nbsp;•&nbsp; <a href="https://t.me/claude7dayslink_bot">Bot DM</a> &nbsp;•&nbsp; <a href="https://t.me/taratechupdate">Channel Update</a></div>
+  <div>TARATECH STUDIO — CLAUDE GUEST PASS BY TARATECH</div>
+  <div><a href="https://t.me/taratechstudio_bot">BOT TOKO</a> &nbsp;•&nbsp; <a href="https://t.me/claude7dayslink_bot">BOT DM</a> &nbsp;•&nbsp; <a href="https://t.me/taratechupdate">CHANNEL UPDATE</a></div>
 </div></footer>
 
 <div class="sticky">
-  <a class="btn tele" href="https://t.me/taratechstudio_bot">Order Akses</a>
+  <a class="btn" href="https://t.me/taratechstudio_bot">Order Akses</a>
 </div>
 </body>
 </html>
