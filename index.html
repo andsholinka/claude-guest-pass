@@ -58,7 +58,6 @@
   .live-pill { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .1em; color: var(--green); display: flex; align-items: center; gap: 7px; white-space: nowrap; }
   .live-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 1.8s infinite; }
   @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
-  .nav-cta { background: var(--orange); color: #1c0d06; font-weight: 800; padding: 9px 18px; border-radius: 6px; text-decoration: none; font-size: 14px; white-space: nowrap; }
   .lang-switch { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex: none; }
   .lang-switch button { background: transparent; color: var(--muted); border: 0; font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 700; padding: 7px 10px; cursor: pointer; }
   .lang-switch button.on { background: var(--orange); color: #1c0d06; }
@@ -180,7 +179,6 @@
   <div class="nav-right">
     <div class="lang-switch" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" onclick="ttSetLang('id')">ID</button><button type="button" data-lang="en" onclick="ttSetLang('en')">EN</button></div>
     <span class="live-pill"><span class="dot"></span><span data-i18n-id="LIVE · BERBURU 24 JAM" data-i18n-en="LIVE · HUNTING 24/7">LIVE · BERBURU 24 JAM</span></span>
-    <a class="nav-cta" href="https://t.me/taratechstudio_bot" data-i18n-id="Order Sekarang" data-i18n-en="Order Now">Order Sekarang</a>
   </div>
 </div></header>
 
