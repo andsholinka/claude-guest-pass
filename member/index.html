@@ -42,10 +42,12 @@
   .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
   header.nav { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--nav-bg); backdrop-filter: blur(8px); z-index: 10; }
   header.nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
-  .brand { font-family: Archivo, sans-serif; font-weight: 900; font-size: 19px; text-decoration: none; color: var(--ink); }
+  .brand { font-family: Archivo, sans-serif; font-weight: 900; font-size: 19px; text-decoration: none; color: var(--ink); display: inline-flex; align-items: center; }
+  .brand-icon { width: 32px; height: 32px; display: block; flex: none; position: relative; z-index: 0; }
+  .brand-text { position: relative; z-index: 1; margin-left: -12px; }
   .brand em { font-style: normal; color: var(--orange); }
   .brand small { font-family: "JetBrains Mono", monospace; font-weight: 400; font-size: 11px; color: var(--muted); letter-spacing: .14em; margin-left: 6px; }
-  nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; white-space: nowrap; }
   nav a:hover { color: var(--ink); }
   .head-right { display: flex; align-items: center; gap: 14px; }
   .lang-switch { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex: none; }
@@ -79,6 +81,7 @@
   .empty { color: var(--muted); font-size: 15px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .note { color: var(--muted); font-size: 14px; padding: 28px 0 44px; }
   @media (max-width: 560px) {
+    nav { display: none; }
     .badge { display: none; }
     .row { padding: 14px 0; }
     .name { font-size: 17px; }
@@ -89,15 +92,15 @@
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="/">Tara<em>Tech</em><small>STUDIO</small></a>
+  <a class="brand" href="/"><img class="brand-icon" src="/icon-robot-anim.png" alt="" width="32" height="32"><span class="brand-text">Tara<em>Tech</em><small>STUDIO</small></span></a>
   <div class="head-right"><nav><a href="/" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><a href="https://t.me/taratechstudio_bot" data-i18n-id="Order di Bot" data-i18n-en="Order in Bot">Order di Bot</a></nav><div class="lang-switch" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" onclick="ttSetLang('id')">ID</button><button type="button" data-lang="en" onclick="ttSetLang('en')">EN</button></div><button type="button" class="theme-toggle" onclick="ttToggleTheme()" aria-label="Mode gelap / terang"><span id="theme-icon">☀</span></button></div>
 </div></header>
 <div class="wrap">
   <div class="hero">
-    <div class="eyebrow" data-i18n-id="Daftar member — diperbarui 28 Dec 2026, 18:25 WIB" data-i18n-en="Member list — updated 28 Dec 2026, 18:25 WIB">Daftar member — diperbarui 28 Dec 2026, 18:25 WIB</div>
+    <div class="eyebrow" data-i18n-id="Daftar member — diperbarui 28 Dec 2026, 19:36 WIB" data-i18n-en="Member list — updated 28 Dec 2026, 19:36 WIB">Daftar member — diperbarui 28 Dec 2026, 19:36 WIB</div>
     <h1 data-i18n-id="Member <em>Aktif</em>" data-i18n-en="Active <em>Members</em>">Member <em>Aktif</em></h1>
     <p data-i18n-id="Member akses Claude Guest Pass by TaraTech yang masih aktif sekarang. Username dan ID Telegram disamarkan demi privasi member." data-i18n-en="Claude Guest Pass by TaraTech access members who are still active right now. Telegram usernames and IDs are masked to protect member privacy.">Member akses Claude Guest Pass by TaraTech yang masih aktif sekarang. Username dan ID Telegram disamarkan demi privasi member.</p>
-    <div class="status"><span class="dot"></span><span data-i18n-id="46 MEMBER AKTIF • DIPERBARUI 28 Dec 2026, 18:25 WIB" data-i18n-en="46 ACTIVE MEMBERS • UPDATED 28 Dec 2026, 18:25 WIB">46 MEMBER AKTIF • DIPERBARUI 28 Dec 2026, 18:25 WIB</span></div>
+    <div class="status"><span class="dot"></span><span data-i18n-id="47 MEMBER AKTIF • DIPERBARUI 28 Dec 2026, 19:36 WIB" data-i18n-en="47 ACTIVE MEMBERS • UPDATED 28 Dec 2026, 19:36 WIB">47 MEMBER AKTIF • DIPERBARUI 28 Dec 2026, 19:36 WIB</span></div>
   </div>
 
   <section>
@@ -255,6 +258,11 @@
         <div class="who"><div class="name">@Na••••</div><div class="uid">ID 516••••40</div></div>
         <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
         <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="29 Dec 2026 17:17">habis 29 Dec 2026 17:17 WIB</div></div>
+      </div>
+      <div class="row" data-exp="1798544410">
+        <div class="who"><div class="name">@In••n</div><div class="uid">ID 859••••05</div></div>
+        <div class="badge" data-tier-days="1" data-tier-case="title">24 Jam</div>
+        <div class="when"><div class="left">—</div><div class="exp" data-exp-fmt="29 Dec 2026 18:40">habis 29 Dec 2026 18:40 WIB</div></div>
       </div>
       <div class="row" data-exp="1798627525">
         <div class="who"><div class="name">@Fa••••••6</div><div class="uid">ID 532••••56</div></div>
